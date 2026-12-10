@@ -160,12 +160,29 @@ button:disabled{opacity:.5;cursor:default}
   $('relinkBtn').onclick=function(){localStorage.removeItem(K_TOK);show('token')};
   $('logoutBtn').onclick=function(){$('whoami').textContent='صفحة الإدارة';boot()};
 
+  function extractCatalog(txt){
+    var i=txt.indexOf('const catalog = ');
+    if(i<0)throw new Error('catalog');
+    var s=txt.indexOf('[',i),depth=0,inStr=false,esc=false;
+    for(var j=s;j<txt.length;j++){
+      var c=txt.charAt(j);
+      if(inStr){
+        if(esc){esc=false}
+        else if(c==='\\'){esc=true}
+        else if(c==='"'){inStr=false}
+      }else{
+        if(c==='"'){inStr=true}
+        else if(c==='['){depth++}
+        else if(c===']'){depth--; if(depth===0)return JSON.parse(txt.slice(s,j+1))}
+      }
+    }
+    throw new Error('catalog parse');
+  }
+
   function loadCatalog(){
     $('list').innerHTML='<p class="hint">بنحمّل المنتجات…</p>';
     fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(txt){
-      var m=txt.match(/const catalog = (\[[\s\S]*?\]);\nconst A=/);
-      if(!m)throw new Error('catalog');
-      state.catalog=JSON.parse(m[1]);
+      state.catalog=extractCatalog(txt);
       return fetch(FILE,{cache:'no-store'});
     }).then(function(r){return r.ok?r.text():''}).then(function(js){
       var map={};

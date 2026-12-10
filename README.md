@@ -1,33 +1,26 @@
-# Vatrina storefront · private design preview
+# ڤاترينا — واجهة المتجر
 
-Static storefront for Vatrina (ڤاترينا): Arabic RTL, mobile first, visible catalogue prices, and a WhatsApp order button per product. Nothing here is published.
+موقع واجهة متجر ڤاترينا (ملابس نسائية): عربي RTL، موبايل أولاً، الأسعار ظاهرة، والطلب على واتساب.
 
-## What is in this repository
+**اللينك:** https://yasmienmansour.github.io/vatrina-preview/
 
-- `index.html` — the chosen design (off-white, black and deep burgundy), with photo circles for the categories. One self-contained file: styles, catalogue and script are inside it, and the product photos and font load from the public sources listed below. Open it in a browser to see the site.
-- `design-1.html` — the first option (soft pink and cream), kept for comparison.
-- `design-3.html` — the third option (magazine layout), kept for comparison.
+## الملفات
 
-All three use the same four products, the same prices and the same WhatsApp order links.
+- `index.html` — الموقع كامل في ملف واحد: التصميم والكود وصور المنتجات والخط العربي كلهم جوّه الملف (بيانات مدمجة). مفيش أي تحميل من أي موقع تاني، فالموقع بيفضل شغال لو المتجر القديم وقف.
+- `design-1.html` و `design-3.html` — نسختين تصميم قديمين للرجوع ليهم.
+- `README.md` — الملف ده.
 
-## Pages
+## المحتوى
 
-- Home: split lead photo and headline, photo circles for the categories, product cards, three ordering steps.
-- Product: `index.html?product=<slug>`, for example `index.html?product=turkish-velvet`. Photo, name, price, catalogue sizes, and a WhatsApp button that opens a prepared message.
+- ٤ قطع من الكتالوج: بجاما تركي قطيفة ١٬٢٥٠ ج.م، إسدال ستان أرماني ٨٠٠ ج.م، بجاما Afima ١٬٣٥٠ ج.م، طقم Afima ثلاث قطع ١٬٧٠٠ ج.م.
+- الأقسام: بيجامات / إسدالات / أطقم منزلية، وفوقهم دوائر بتفلتر التشكيلة.
+- زرار الطلب بيفتح رسالة واتساب جاهزة على رقم البيدج ٠١٠٢٢٦٤٨٨٩٩.
 
-## Products in this draft
+## النشر
 
-Four items from the existing catalogue, with the prices shown on the store on 10 December 2026: Turkish velvet pajama (1,250 EGP), Armani satin isdal (800 EGP), Afima pajama (1,350 EGP), Afima three-piece set (1,700 EGP).
+GitHub Pages من الفرع `main` والمجلد الرئيسي. أي تعديل على `index.html` بيتنشر تلقائياً بعد دقيقة تقريباً.
 
-## Sources
+## ملاحظات
 
-- Catalogue, prices and product photos: https://vatrina-style-stories.lovable.app/ (public store, read only)
-- Order number: Vatrina's own WhatsApp, 01022648899
-- Font: Tajawal, SIL Open Font License
-
-## Before this can go live
-
-1. Prices, sizes and stock are confirmed for every item.
-2. Shipping, returns and payment wording is agreed.
-3. The rest of the catalogue is added, if wanted.
-4. Publishing is a separate decision. GitHub Pages needs a public repository on the free plan, so publishing from this private repo is not possible without changing visibility or upgrading the plan.
+- الأسعار من الكتالوج السابق. المقاس والتوفر والتوصيل بيتفقوا مع العميلة على واتساب قبل تأكيد الطلب.
+- صور المنتجات مصدرها المتجر القديم `vatrina-style-stories.lovable.app`.

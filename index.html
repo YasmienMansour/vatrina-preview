@@ -192,6 +192,16 @@ body:has(.detail){padding-block-end:4.5rem}
 .rajab-bar .rb-main{font-size:.88rem;margin:0;letter-spacing:.02em;line-height:1.7}
 .rajab-bar .rb-d{display:inline-block;width:3px;height:3px;background:#e3c79a;transform:rotate(45deg);vertical-align:middle;margin:0 .4rem .15rem}
 .rajab-bar .rb-orn{display:block;width:30px;height:1px;background:#b08d57;margin:.28rem auto 0}
+
+.cform{display:grid;gap:.45rem;margin:.9rem 0 .35rem}
+.cform .fld{display:block}
+.cform .lbl{display:block;font-size:.7rem;color:#7d6d5f;margin:0 0 .22rem}
+.cform .lbl .st{color:#a8324a}
+.cform input,.cform select,.cform textarea{width:100%;font:inherit;font-size:.85rem;padding:.5rem .6rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:inherit;line-height:1.7}
+.cform textarea{min-height:2.6rem;resize:vertical}
+.cform .bad input,.cform .bad select,.cform .bad textarea{border-color:#a8324a}
+.cform .ferr{font-size:.72rem;color:#a8324a;margin:.15rem 0 0;line-height:1.8}
+.shipnote{font-size:.72rem;color:#8a7a6a;margin:.35rem 0 0}
 </style></head><body>
 <div class="rajab-bar" role="note">
   <p class="rb-top">رَجَب ١٤٤٨</p>
@@ -1153,6 +1163,63 @@ function colTxt(p,c){return (c && String(p.name||'').indexOf(c)===-1)?c:''}
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
 var cart=load();
+var CKEY='vp_customer';
+function loadCust(){try{return JSON.parse(localStorage.getItem(CKEY)||'{}')}catch(e){return {}}}
+var cust=loadCust();
+function saveCust(){try{localStorage.setItem(CKEY,JSON.stringify(cust))}catch(e){}}
+var GOVS=['القاهرة','الجيزة','الإسكندرية','الدقهلية','الشرقية','القليوبية','المنوفية','الغربية','كفر الشيخ','البحيرة','دمياط','بورسعيد','الإسماعيلية','السويس','شمال سيناء','جنوب سيناء','الفيوم','بني سويف','المنيا','أسيوط','سوهاج','قنا','الأقصر','أسوان','البحر الأحمر','الوادي الجديد','مطروح'];
+function validPhone(p){return /^01[0-9]{9}$/.test(String(p||'').replace(/\s|-/g,'').trim())}
+function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function formHtml(){
+  var g=GOVS.map(function(x){return '<option value="'+x+'"'+(cust.gov===x?' selected':'')+'>'+x+'</option>'}).join('');
+  return '<div class="cform" id="custForm">'+
+    '<label class="fld"><span class="lbl">الاسم <span class="st">*</span></span><input type="text" data-f="name" autocomplete="name" value="'+esc(cust.name)+'"></label>'+
+    '<label class="fld"><span class="lbl">رقم الموبايل <span class="st">*</span></span><input type="tel" inputmode="numeric" data-f="phone" autocomplete="tel" placeholder="01xxxxxxxxx" value="'+esc(cust.phone)+'"></label>'+
+    '<label class="fld"><span class="lbl">المحافظة <span class="st">*</span></span><select data-f="gov"><option value="">اختاري المحافظة</option>'+g+'</select></label>'+
+    '<label class="fld"><span class="lbl">العنوان <span class="st">*</span></span><textarea data-f="addr" rows="2" autocomplete="street-address">'+esc(cust.addr)+'</textarea></label>'+
+    '<label class="fld"><span class="lbl">ملاحظات (اختياري)</span><input type="text" data-f="note" value="'+esc(cust.note)+'"></label>'+
+    '<p class="ferr" id="custErr" hidden></p>'+
+  '</div>';
+}
+function checkCust(){
+  var e=[];
+  if(!String(cust.name||'').trim())e.push('الاسم');
+  if(!validPhone(cust.phone))e.push('رقم الموبايل');
+  if(!cust.gov)e.push('المحافظة');
+  if(!String(cust.addr||'').trim())e.push('العنوان');
+  return e;
+}
+function bindForm(total,hasUnpriced){
+  var form=$('#custForm'); if(!form)return;
+  $$('[data-f]',form).forEach(function(el){
+    el.oninput=el.onchange=function(){
+      cust[el.dataset.f]=el.value; saveCust();
+      var fld=el.closest('.fld'); if(fld)fld.classList.remove('bad');
+      var er=$('#custErr'); if(er)er.hidden=true;
+      var m=buildMsg(total,hasUnpriced);
+      var a=$('#waSend'); if(a)a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+      var p=$('#waPrev'); if(p)p.textContent=m;
+    };
+  });
+  var a=$('#waSend');
+  if(a)a.addEventListener('click',function(ev){
+    var errs=checkCust();
+    if(!errs.length)return;
+    ev.preventDefault();
+    $$('[data-f]',form).forEach(function(el){
+      var f=el.dataset.f;
+      var bad=(f==='name'&&!String(cust.name||'').trim())||(f==='phone'&&!validPhone(cust.phone))||(f==='gov'&&!cust.gov)||(f==='addr'&&!String(cust.addr||'').trim());
+      var fld=el.closest('.fld'); if(fld)fld.classList.toggle('bad',bad);
+    });
+    var er=$('#custErr');
+    if(er){
+      var t='كمّلي البيانات المطلوبة الأول: '+errs.join('، ')+'.';
+      if(String(cust.phone||'').trim() && !validPhone(cust.phone))t='رقم الموبايل لازم يكون ١١ رقم ويبدأ بـ ٠١. '+t;
+      er.hidden=false; er.textContent=t;
+    }
+    form.scrollIntoView({block:'center'});
+  });
+}
 
 /* ---------- header button ---------- */
 var head=$('header.site');
@@ -1247,9 +1314,12 @@ function render(){
   body.innerHTML=rows;
   var msg=buildMsg(total,hasUnpriced);
   foot.innerHTML='<div class="ctotal"><span>الإجمالي</span><b>'+fmt(total)+'</b></div>'+
+    '<p class="shipnote">الأسعار لا تشمل التوصيل.</p>'+
     (hasUnpriced?'<p class="cnote">القطع اللي مكتوب عليها «السعر يتحدد على واتساب» مش محسوبة في الإجمالي، وبنأكد سعرها معاكي على واتساب.</p>':'')+
-    '<a class="button wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'">ابعتي الطلب على واتساب</a>'+
+    formHtml()+
+    '<a class="button wa" id="waSend" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'">ابعتي الطلب على واتساب</a>'+
     '<div class="waprev" id="waPrev">'+msg.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div>';
+  bindForm(total,hasUnpriced);
   $$('[data-inc]',body).forEach(function(b){b.onclick=function(){cart[+b.dataset.inc].qty+=1;persist();count();render()}});
   $$('[data-dec]',body).forEach(function(b){b.onclick=function(){var it=cart[+b.dataset.dec];it.qty-=1;if(it.qty<1)cart.splice(+b.dataset.dec,1);persist();count();render()}});
   $$('[data-rm]',body).forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.rm,1);persist();count();render()}});
@@ -1264,6 +1334,14 @@ function buildMsg(total,hasUnpriced){
   L.push('');
   L.push('الإجمالي: '+fmt(total));
   if(hasUnpriced)L.push('(القطع اللي سعرها «السعر يتحدد على واتساب» مش داخلة في الإجمالي)');
+  L.push('الأسعار لا تشمل التوصيل');
+  var C=[];
+  if(String(cust.name||'').trim())C.push('الاسم: '+String(cust.name).trim());
+  if(String(cust.phone||'').trim())C.push('الموبايل: '+String(cust.phone).trim());
+  if(cust.gov)C.push('المحافظة: '+cust.gov);
+  if(String(cust.addr||'').trim())C.push('العنوان: '+String(cust.addr).trim());
+  if(String(cust.note||'').trim())C.push('ملاحظات: '+String(cust.note).trim());
+  if(C.length){L.push('');L=L.concat(C)}
   return L.join('\n');
 }
 
@@ -1271,6 +1349,11 @@ function buildMsg(total,hasUnpriced){
 var cur=new URLSearchParams(location.search).get('product');
 var cp=cur?item(cur):null;
 if(cp){
+  var dprice=$('.detail-price');
+  if(dprice && !$('.detail-copy .shipnote')){
+    var sn=document.createElement('p');sn.className='shipnote';sn.textContent='الأسعار لا تشمل التوصيل.';
+    dprice.parentNode.insertBefore(sn,dprice.nextSibling);
+  }
   var obox=$('.detail-copy .order-box');
   if(obox){
     var nn=num(cp.slug);

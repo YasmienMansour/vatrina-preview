@@ -41,11 +41,22 @@ button:disabled{opacity:.5;cursor:default}
 .savebar .inner{max-width:34rem;margin:0 auto;display:flex;align-items:center;gap:.8rem}
 .savebar .count{font-size:.78rem;color:var(--muted);flex:1}
 .hidden{display:none!important}
+.colors{grid-column:1/-1;margin:.55rem 0 .1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:.35rem;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:.2rem .45rem .2rem .2rem;font-size:.76rem}
+.chip img{width:1.6rem;height:1.6rem;border-radius:50%;object-fit:cover;display:block}
+.chip .x{border:0;background:transparent;color:#8c2f2f;padding:0 .2rem;font-size:1rem;line-height:1;cursor:pointer}
+.chips-empty{font-size:.76rem;color:var(--muted)}
+button.mini{padding:.4rem .85rem;font-size:.78rem}
+.addform{margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:flex-end}
+.addform input[type=text]{flex:1 1 9rem;padding:.55rem .7rem}
+.filelbl{font-size:.76rem;color:var(--muted);display:block}
+.filelbl input{display:block;margin:.25rem 0 0;font-size:.74rem;max-width:11rem}
 .bar{display:flex;align-items:center;justify-content:center;gap:.6rem;background:var(--soft);color:#6b5a45;border-bottom:1px solid #e9ddc7;font-size:.72rem;letter-spacing:.14em;padding:.55rem 1rem}
 </style>
 </head>
 <body>
-<div class="bar">إدارة ڤاترينا<span aria-hidden="true">·</span>الأسعار فقط</div>
+<div class="bar">إدارة ڤاترينا<span aria-hidden="true">·</span>الأسعار والألوان</div>
 <header class="top">
   <a class="wordmark" href="./"><span>ڤاترينا</span><small>VATRINA</small></a>
   <span class="tag" id="whoami">صفحة الإدارة</span>
@@ -96,8 +107,8 @@ button:disabled{opacity:.5;cursor:default}
 
   <!-- ٤ · المنتجات -->
   <section id="panel" class="hidden">
-    <h1>أسعار المنتجات</h1>
-    <p class="lead">عدّلي السعر بأرقام إنجليزي. سيبيه فاضي لو القطعة من غير سعر.</p>
+    <h1>أسعار المنتجات وألوانها</h1>
+    <p class="lead">عدّلي السعر بأرقام إنجليزي، وسيبيه فاضي لو القطعة من غير سعر. وتحت كل قطعة تقدري تضيفي لون بصورة أو تشيلي لون.</p>
     <div id="list"></div>
     <p class="msg" id="saveMsg"></p>
     <div class="row" style="margin-top:1.2rem">
@@ -118,10 +129,10 @@ button:disabled{opacity:.5;cursor:default}
 <script>
 (function(){
   'use strict';
-  var OWNER='YasmienMansour', REPO='vatrina-preview', FILE='prices.js', BRANCH='main';
+  var OWNER='YasmienMansour', REPO='vatrina-preview', FILE='prices.js', VFILE='variants.js', BRANCH='main';
   var K_PIN='vp_admin_pin', K_TOK='vp_admin_token';
   var $=function(id){return document.getElementById(id)};
-  var state={catalog:[],original:{},current:{}};
+  var state={catalog:[],original:{},current:{},variants:{},origVariants:{}};
 
   function show(id){['setup','lock','token','panel'].forEach(function(s){$(s).classList.toggle('hidden',s!==id)});$('savebar').classList.toggle('hidden',id!=='panel')}
   function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('')})}
@@ -179,6 +190,16 @@ button:disabled{opacity:.5;cursor:default}
     throw new Error('catalog parse');
   }
 
+  function loadVariants(){
+    return fetch(VFILE,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(js){
+      var map={};
+      var mm=js.match(/window\.VARIANTS\s*=\s*(\{[\s\S]*\});/);
+      if(mm){try{map=JSON.parse(mm[1])}catch(e){}}
+      state.variants=map;
+      state.origVariants=JSON.parse(JSON.stringify(map));
+    }).catch(function(){state.variants={};state.origVariants={}});
+  }
+
   function loadCatalog(){
     $('list').innerHTML='<p class="hint">بنحمّل المنتجات…</p>';
     fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(txt){
@@ -193,6 +214,8 @@ button:disabled{opacity:.5;cursor:default}
         state.original[p.slug]=(typeof v==='number')?v:null;
       });
       state.current=JSON.parse(JSON.stringify(state.original));
+      return loadVariants();
+    }).then(function(){
       render();
     }).catch(function(){ $('list').innerHTML='<p class="msg err">مش قادرة أحمّل المنتجات. جرّبي تحديث الصفحة.</p>' });
   }
@@ -209,7 +232,8 @@ button:disabled{opacity:.5;cursor:default}
       groups[c].forEach(function(p){
         var v=state.current[p.slug];
         html+='<div class="item"><div class="name">'+esc(p.name)+'<em>'+esc(p.slug)+'</em></div>'+
-          '<input type="number" inputmode="numeric" min="0" step="10" data-slug="'+esc(p.slug)+'" value="'+(v==null?'':v)+'" placeholder="—"></div>';
+          '<input type="number" inputmode="numeric" min="0" step="10" data-slug="'+esc(p.slug)+'" value="'+(v==null?'':v)+'" placeholder="—">'+
+          '<div class="colors" data-cslug="'+esc(p.slug)+'">'+chipsHtml(p.slug)+'</div></div>';
       });
     });
     $('list').innerHTML=html;
@@ -220,7 +244,79 @@ button:disabled{opacity:.5;cursor:default}
         updateCount();
       });
     });
+    $('list').addEventListener('click',onListClick);
+    $('list').addEventListener('change',onListChange);
     updateCount();
+  }
+
+  function onListClick(e){
+    var addBtn=e.target.closest('[data-addc]');
+    if(addBtn){
+      var f=addBtn.closest('.colors').querySelector('.addform');
+      f.classList.toggle('hidden');
+      if(!f.classList.contains('hidden'))f.querySelector('.cname').focus();
+      return;
+    }
+    var del=e.target.closest('[data-delc]');
+    if(del){
+      var slug=del.closest('.colors').dataset.cslug;
+      var arr=(state.variants[slug]||[]).slice();
+      arr.splice(Number(del.dataset.delc),1);
+      if(arr.length)state.variants[slug]=arr; else delete state.variants[slug];
+      render();msg('','');return;
+    }
+    var sv=e.target.closest('[data-savec]');
+    if(sv){
+      var box=sv.closest('.colors'), s2=box.dataset.cslug, f2=box.querySelector('.addform');
+      var nm=f2.querySelector('.cname').value.trim();
+      if(!nm){msg('اكتبي اسم اللون الأول.','err');return}
+      if(!f2._img){msg('اختاري صورة اللون الأول.','err');return}
+      var arr2=(state.variants[s2]||[]).slice();
+      arr2.push({name:nm,img:f2._img});
+      state.variants[s2]=arr2;
+      msg('اللون اتضاف — متنسيش «حفظ التعديلات» تحت.','ok');
+      render();return;
+    }
+  }
+
+  function onListChange(e){
+    var inp=e.target.closest('.cfile');
+    if(!inp||!inp.files||!inp.files[0])return;
+    var form=inp.closest('.addform');
+    shrink(inp.files[0]).then(function(url){
+      form._img=url;
+      msg('الصورة جاهزة ('+Math.round(url.length/1024)+' كيلو) — دوسي «أضيفي اللون».','ok');
+    }).catch(function(){msg('الصورة مش مقروءة. جرّبي صورة تانية.','err')});
+  }
+
+  function chipsHtml(slug){
+    var vs=state.variants[slug]||[];
+    var chips=vs.map(function(v,i){
+      return '<span class="chip"><img src="'+v.img+'" alt=""><span>'+esc(v.name)+'</span><button class="x" type="button" data-delc="'+i+'" aria-label="شيل اللون">×</button></span>';
+    }).join('');
+    return '<div class="chips">'+(chips||'<span class="chips-empty">من غير ألوان — القطعة بتظهر بلون واحد</span>')+'</div>'+
+      '<div class="row" style="margin-top:.45rem"><button class="ghost mini" type="button" data-addc="1">+ لون</button></div>'+
+      '<div class="addform hidden"><input type="text" class="cname" placeholder="اسم اللون (مثال: بني ملكي)">'+
+      '<label class="filelbl">صورة اللون<input type="file" accept="image/*" class="cfile"></label>'+
+      '<button class="mini" type="button" data-savec="1">أضيفي اللون</button></div>';
+  }
+
+  function shrink(file){
+    return new Promise(function(res,rej){
+      var fr=new FileReader();
+      fr.onload=function(){
+        var im=new Image();
+        im.onload=function(){
+          var max=900,w=im.width,h=im.height;
+          if(w>max){h=Math.round(h*max/w);w=max}
+          var c=document.createElement('canvas');c.width=w;c.height=h;
+          c.getContext('2d').drawImage(im,0,0,w,h);
+          res(c.toDataURL('image/jpeg',0.82));
+        };
+        im.onerror=rej;im.src=fr.result;
+      };
+      fr.onerror=rej;fr.readAsDataURL(file);
+    });
   }
 
   function changes(){
@@ -231,29 +327,42 @@ button:disabled{opacity:.5;cursor:default}
     return out;
   }
 
+  function variantsChanged(){return JSON.stringify(state.variants)!==JSON.stringify(state.origVariants)}
+
   function updateCount(){
-    var n=Object.keys(changes()).length;
+    var n=Object.keys(changes()).length+(variantsChanged()?1:0);
     $('changeCount').textContent = n? (n+' تعديل') : 'مفيش تغييرات';
     $('saveBtn').disabled = n===0;
   }
 
-  $('saveBtn').onclick=function(){
-    var tok=localStorage.getItem(K_TOK); if(!tok)return;
-    var diff=changes(); if(!Object.keys(diff).length)return;
-    var all={}; Object.keys(state.current).forEach(function(s){all[s]=state.current[s]});
-    var body='window.PRICES='+JSON.stringify(all)+';\n';
+  function putFile(tok,file,body,message){
     var b64=btoa(unescape(encodeURIComponent(body)));
-    var api='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+FILE;
-    $('saveBtn').disabled=true; msg('بنحفظ…','');
-    fetch(api+'?ref='+BRANCH,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}})
+    var api='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+file;
+    return fetch(api+'?ref='+BRANCH,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}})
       .then(function(r){ if(r.status===404)return {sha:null}; if(!r.ok)throw new Error('read '+r.status); return r.json() })
       .then(function(j){
         return fetch(api,{method:'PUT',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'},
-          body:JSON.stringify({message:'تحديث الأسعار من صفحة الإدارة',content:b64,branch:BRANCH,sha:j.sha||undefined})});
+          body:JSON.stringify({message:message,content:b64,branch:BRANCH,sha:j.sha||undefined})});
       })
-      .then(function(r){ if(!r.ok)throw new Error('write '+r.status); return r.json() })
+      .then(function(r){ if(!r.ok)throw new Error('write '+r.status); return r.json() });
+  }
+
+  $('saveBtn').onclick=function(){
+    var tok=localStorage.getItem(K_TOK); if(!tok)return;
+    var jobs=[];
+    if(Object.keys(changes()).length){
+      var all={}; Object.keys(state.current).forEach(function(s){all[s]=state.current[s]});
+      jobs.push([FILE,'window.PRICES='+JSON.stringify(all)+';\n','تحديث الأسعار من صفحة الإدارة']);
+    }
+    if(variantsChanged()){
+      jobs.push([VFILE,'window.VARIANTS='+JSON.stringify(state.variants)+';\n','تحديث ألوان المنتجات من صفحة الإدارة']);
+    }
+    if(!jobs.length)return;
+    $('saveBtn').disabled=true; msg('بنحفظ…','');
+    jobs.reduce(function(p,job){return p.then(function(){return putFile(tok,job[0],job[1],job[2])})},Promise.resolve())
       .then(function(){
         state.original=JSON.parse(JSON.stringify(state.current));
+        state.origVariants=JSON.parse(JSON.stringify(state.variants));
         updateCount();
         msg('اتحفظت ✓ الموقع بيتحدّث في دقيقة تقريباً.','ok');
       })

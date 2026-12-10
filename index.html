@@ -142,6 +142,44 @@ body:has(.detail){padding-block-end:4.5rem}
 .sw.on{border:2.5px solid #5d2b3a;color:#5d2b3a;font-weight:700}
 .sw.on::after{content:'\2713'}
 .vname{font-size:.74rem;color:#4a453f;margin:.3rem 0 0;line-height:1.4}
+
+.cartbtn{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:.35rem}
+.cartbtn b{font-weight:700}
+.cartbtn .n{min-width:1.35rem;height:1.35rem;border-radius:999px;background:var(--accent);color:#fff;font-size:.7rem;display:inline-flex;align-items:center;justify-content:center;padding:0 .3rem}
+.card-actions{margin:.5rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.mini-link{font:inherit;font-size:.76rem;background:none;border:1px solid var(--line);border-radius:999px;padding:.35rem .7rem;color:var(--accent);cursor:pointer;text-decoration:none;display:inline-block}
+.mini-link.add{background:var(--accent);color:#fff;border-color:var(--accent)}
+.card .hint-inline{font-size:.7rem;color:#8c2f2f}
+.dots.need{outline:2px solid #8c2f2f;outline-offset:4px;border-radius:999px}
+.drawer{position:fixed;inset-inline:0;bottom:0;background:#fff;border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -12px 40px rgba(28,26,23,.14);transform:translateY(105%);transition:transform .25s ease;z-index:80;max-height:82vh;overflow:auto;padding:1rem 1.1rem calc(1rem + env(safe-area-inset-bottom))}
+.drawer.open{transform:none}
+.dhead{display:flex;align-items:center;justify-content:space-between;margin:0 0 .6rem}
+.dhead h2{font-size:1rem;margin:0}
+.dclose{background:none;border:0;font-size:1.3rem;line-height:1;color:var(--muted);cursor:pointer;padding:0 .2rem}
+.crow{display:grid;grid-template-columns:1fr auto;gap:.15rem .6rem;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+.crow .cn{font-size:.84rem;line-height:1.4}
+.crow .cc{font-size:.72rem;color:var(--muted)}
+.crow .cp{font-size:.8rem;color:var(--accent);white-space:nowrap;grid-column:1}
+.crow .qty{grid-column:2;grid-row:1/4;align-self:center;display:flex;align-items:center;gap:.45rem}
+.qty button{width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.95rem;line-height:1;cursor:pointer;padding:0}
+.qty .rm{border-color:#e6cfcf;color:#8c2f2f;font-size:.8rem}
+.qty span{min-width:1rem;text-align:center;font-size:.85rem}
+.ctotal{display:flex;justify-content:space-between;align-items:baseline;margin:.9rem 0 .2rem;font-size:.95rem}
+.ctotal b{font-size:1.05rem;color:var(--accent)}
+.cnote{font-size:.72rem;color:var(--muted);margin:.2rem 0 .8rem;line-height:1.6}
+.cempty{font-size:.85rem;color:var(--muted);margin:.6rem 0 1rem;line-height:1.8}
+.wa{display:block;text-align:center;text-decoration:none}
+.waprev{font-size:.72rem;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;margin:.8rem 0 0;white-space:pre-wrap;line-height:1.7;direction:rtl}
+@media(max-width:719px){.site{grid-template-columns:1fr auto auto;gap:.55rem}.cartbtn{font-size:.82rem}.contact{font-size:.82rem}}
+.detail-cart{margin:0 0 1rem}
+.detail-cart .button{width:100%}
+.drow{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.3rem 0 .8rem}
+.detail-dots{display:inline-flex;width:auto;margin:0;padding:0;gap:.4rem}
+.detail-dots .sw{width:1.9rem;height:1.9rem}
+.detail-dots.need{outline:2px solid #8c2f2f;outline-offset:3px;border-radius:999px;padding:.15rem .25rem}
+.detail-vname{font-size:.84rem;color:var(--muted);margin:0}
+.detail-cart .hint-inline[hidden]{display:none!important}
+.detail-cart .hint-inline{display:block;font-size:.74rem;color:#8c2f2f;margin:.45rem 0 0}
 </style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a><p class="site-date" id="site-date"></p></div></footer><script src="prices.js"></script><script src="variants.js"></script><script>const catalog = [
  {
   "slug": "satin-isdal",
@@ -1081,4 +1119,174 @@ if (product) {
     for (const s of art.querySelectorAll('.sw')) { const on = s === b; s.classList.toggle('on', on); s.setAttribute('aria-pressed', String(on)); }
   });
 }
-</script><script>(function(){var el=document.getElementById('site-date');if(!el)return;var d=new Date();try{var h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d);var g=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);el.textContent=h+' · '+g}catch(e){el.textContent=new Intl.DateTimeFormat('ar-EG',{dateStyle:'long'}).format(d)}})();</script></body></html>
+</script><script>(function(){var el=document.getElementById('site-date');if(!el)return;var d=new Date();try{var h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d);var g=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);el.textContent=h+' · '+g}catch(e){el.textContent=new Intl.DateTimeFormat('ar-EG',{dateStyle:'long'}).format(d)}})();</script>
+<script>
+(function(){
+'use strict';
+var KEY='vp_cart', WA='201022648899';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function num(slug){var v=(window.PRICES||{})[slug];return typeof v==='number'?v:null}
+function fmt(n){var d=String(n),s='',c=0;for(var i=d.length-1;i>=0;i--){s=d[i]+s;if(++c%3===0&&i>0)s='٬'+s}return s.replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[+x]})+' ج.م'}
+function ar(n){return String(n).replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[+x]})}
+function item(slug){return catalog.filter(function(p){return p.slug===slug})[0]}
+function pu(n,q){return (fmt(n)+' × '+ar(q)).replace(/ /g,'\u00A0')}
+function colTxt(p,c){return (c && String(p.name||'').indexOf(c)===-1)?c:''}
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+var cart=load();
+
+/* ---------- header button ---------- */
+var head=$('header.site');
+var btn=document.createElement('button');
+btn.type='button';btn.className='cartbtn';btn.id='cartBtn';
+btn.innerHTML='<b>السلة</b><span class="n" id="cartCount">٠</span>';
+var contact=$('.contact',head);
+head.insertBefore(btn,contact||null);
+
+/* ---------- drawer ---------- */
+var dr=document.createElement('section');
+dr.className='drawer';dr.id='cartDrawer';
+dr.setAttribute('aria-label','السلة');
+dr.innerHTML='<div class="dhead"><h2>سلتك</h2><button class="dclose" type="button" id="cartClose" aria-label="قفل السلة">×</button></div>'+
+ '<div id="cartBody"><p class="cempty">بتحمّل السلة…</p></div>'+
+ '<div id="cartFoot"></div>';
+document.body.appendChild(dr);
+$('#cartClose').onclick=function(){dr.classList.remove('open')};
+btn.onclick=function(){dr.classList.add('open');render()};
+
+/* ---------- card actions ---------- */
+$$('.card').forEach(function(art){
+  var slug=art.dataset.slug, p=item(slug); if(!p)return;
+  var vs=(window.VARIANTS&&window.VARIANTS[slug])||[];
+  if(vs.length>1){
+    art.dataset.color='';
+    var first=$('.sw',art); if(first)first.classList.remove('on');
+    var nm=$('.vname',art); if(nm)nm.textContent='اختاري اللون';
+  }
+  var box=document.createElement('div'); box.className='card-actions';
+  if(num(slug)===null){
+    var q='مرحبا ڤاترينا 🤍 عايزة أعرف سعر: '+p.name;
+    box.innerHTML='<a class="mini-link" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(q)+'">اسألي عن السعر على واتساب</a>';
+  }else{
+    box.innerHTML='<button class="mini-link add" type="button">أضيفي للسلة</button><span class="hint-inline" hidden>اختاري اللون الأول</span>';
+    var add=$('.add',box);
+    add.onclick=function(){
+      var need=((window.VARIANTS&&window.VARIANTS[slug])||[]).length>1 && !art.dataset.color;
+      if(need){
+        var d=$('.dots',art); if(d)d.classList.add('need');
+        var hint=$('.hint-inline',box); if(hint)hint.hidden=false;
+        return;
+      }
+      addTo(slug,art.dataset.color||'');
+      var hint2=$('.hint-inline',box); if(hint2)hint2.hidden=true;
+      var d2=$('.dots',art); if(d2)d2.classList.remove('need');
+      dr.classList.add('open'); render();
+    };
+  }
+  art.appendChild(box);
+});
+
+/* track chosen colour from the existing dots */
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('.sw'); if(!b)return;
+  var art=b.closest('.card'); if(!art)return;
+  var nm=$('.vname',art);
+  art.dataset.color=(nm?nm.textContent.replace(/^اللون:\s*/,'').trim():'');
+  var d=$('.dots',art); if(d)d.classList.remove('need');
+  var hint=$('.hint-inline',art.closest('.card')); if(hint)hint.hidden=true;
+},true);
+
+function addTo(slug,color){
+  var ex=cart.filter(function(it){return it.slug===slug&&(it.color||'')===(color||'')})[0];
+  if(ex){ex.qty+=1}else{cart.push({slug:slug,color:color||'',qty:1})}
+  persist();count();
+}
+function count(){
+  var n=cart.reduce(function(a,b){return a+b.qty},0);
+  var el=$('#cartCount'); if(el)el.textContent=ar(n);
+}
+function render(){
+  var body=$('#cartBody'), foot=$('#cartFoot');
+  if(!body)return;
+  if(!cart.length){
+    body.innerHTML='<p class="cempty">السلة فاضية. اختاري قطعة من التشكيلة وهتلاقيها هنا.</p>';
+    foot.innerHTML='';
+    return;
+  }
+  var total=0, hasUnpriced=false, rows='';
+  cart.forEach(function(it,i){
+    var p=item(it.slug)||{name:it.slug};
+    var n=num(it.slug);
+    if(n===null)hasUnpriced=true; else total+=n*it.qty;
+    rows+='<div class="crow"><div class="cn">'+p.name+'</div>'+
+      (colTxt(p,it.color)?'<div class="cc">اللون: '+colTxt(p,it.color)+'</div>':'')+
+      '<div class="cp">'+(n===null?'السعر يتحدد على واتساب':pu(n,it.qty))+'</div>'+
+      '<div class="qty"><button type="button" class="rm" data-rm="'+i+'" aria-label="شيل">×</button>'+
+      '<button type="button" data-dec="'+i+'" aria-label="أقل">−</button><span>'+ar(it.qty)+'</span>'+
+      '<button type="button" data-inc="'+i+'" aria-label="أكتر">+</button></div></div>';
+  });
+  body.innerHTML=rows;
+  var msg=buildMsg(total,hasUnpriced);
+  foot.innerHTML='<div class="ctotal"><span>الإجمالي</span><b>'+fmt(total)+'</b></div>'+
+    (hasUnpriced?'<p class="cnote">القطع اللي مكتوب عليها «السعر يتحدد على واتساب» مش محسوبة في الإجمالي، وبنأكد سعرها معاكي على واتساب.</p>':'')+
+    '<a class="button wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'">ابعتي الطلب على واتساب</a>'+
+    '<div class="waprev" id="waPrev">'+msg.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div>';
+  $$('[data-inc]',body).forEach(function(b){b.onclick=function(){cart[+b.dataset.inc].qty+=1;persist();count();render()}});
+  $$('[data-dec]',body).forEach(function(b){b.onclick=function(){var it=cart[+b.dataset.dec];it.qty-=1;if(it.qty<1)cart.splice(+b.dataset.dec,1);persist();count();render()}});
+  $$('[data-rm]',body).forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.rm,1);persist();count();render()}});
+}
+function buildMsg(total,hasUnpriced){
+  var L=['مرحبا ڤاترينا 🤍 حابة أطلب:'];
+  cart.forEach(function(it){
+    var p=item(it.slug)||{name:it.slug}, n=num(it.slug);
+    var ct=colTxt(p,it.color);
+    L.push('• '+p.name+(ct?' — '+ct:'')+' — '+(n===null?'السعر يتحدد على واتساب':pu(n,it.qty)));
+  });
+  L.push('');
+  L.push('الإجمالي: '+fmt(total));
+  if(hasUnpriced)L.push('(القطع اللي سعرها «السعر يتحدد على واتساب» مش داخلة في الإجمالي)');
+  return L.join('\n');
+}
+
+/* ---------- product page ---------- */
+var cur=new URLSearchParams(location.search).get('product');
+var cp=cur?item(cur):null;
+if(cp){
+  var obox=$('.detail-copy .order-box');
+  if(obox){
+    var nn=num(cp.slug);
+    if(nn===null){
+      var a0=$('a',obox);
+      if(a0){a0.textContent='اسألي عن السعر على واتساب';
+        a0.href='https://wa.me/'+WA+'?text='+encodeURIComponent('مرحبا ڤاترينا 🤍 عايزة أعرف سعر: '+cp.name);}
+    }else{
+      var vs=(window.VARIANTS&&window.VARIANTS[cp.slug])||[];
+      var wrap=document.createElement('div');
+      wrap.className='detail-cart';
+      var dots=vs.length>1?'<div class="drow"><div class="dots detail-dots">'+vs.map(function(v,i){return '<button type="button" class="sw" data-dvi="'+i+'" aria-label="'+v.name+'"></button>'}).join('')+'</div><p class="vname detail-vname">اختاري اللون</p></div>':'';
+      wrap.innerHTML=dots+'<span class="hint-inline" hidden>اختاري اللون الأول</span><button class="button add-detail" type="button">أضيفي للسلة</button>';
+      obox.parentNode.insertBefore(wrap,obox);
+      var chosen='';
+      $$('[data-dvi]',wrap).forEach(function(b){
+        b.onclick=function(){
+          chosen=vs[+b.dataset.dvi].name;
+          $$('[data-dvi]',wrap).forEach(function(x){x.classList.toggle('on',x===b)});
+          $('.detail-vname',wrap).textContent='اللون: '+chosen;
+          $('.hint-inline',wrap).hidden=true;
+        };
+      });
+      $('.add-detail',wrap).onclick=function(){
+        if(vs.length>1&&!chosen){$('.hint-inline',wrap).hidden=false;$('.detail-dots',wrap).classList.add('need');return}
+        addTo(cp.slug,chosen);dr.classList.add('open');render();
+      };
+    }
+  }
+}
+
+count();
+/* show the loading line first, then the real cart */
+setTimeout(render,60);
+})();
+</script>
+</body></html>

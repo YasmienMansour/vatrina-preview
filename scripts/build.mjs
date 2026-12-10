@@ -1,6 +1,6 @@
 // Regenerates the files the live site reads, from products.json.
 // Source of truth: products.json. Outputs: catalog.js, prices.js, variants.js, site.js
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const doc = JSON.parse(readFileSync(new URL('../products.json', import.meta.url), 'utf8'));
 const AR = '٠١٢٣٤٥٦٧٨٩';
@@ -47,5 +47,31 @@ const write = (file, body) => writeFileSync(new URL('../' + file, import.meta.ur
 write('catalog.js', 'const catalog = ' + JSON.stringify(catalog, null, 1) + ';\n');
 write('prices.js', 'window.PRICES=' + JSON.stringify(prices) + ';\n');
 write('variants.js', 'window.VARIANTS=' + JSON.stringify(variants) + ';\n');
-write('site.js', 'window.SITE=' + JSON.stringify(doc.site || {}) + ';\nwindow.SECTIONS=' + JSON.stringify(sections) + ';\n');
+write('site.js', 'window.SITE=' + JSON.stringify(doc.site || {}) + ';\nwindow.SECTIONS=' + JSON.stringify(sections) + ';\nwindow.SECTION_GROUPS=' + JSON.stringify(doc.sectionGroups || []) + ';\n');
 console.log(`catalog: ${catalog.length} products, ${sections.length} sections, ${Object.keys(variants).length} with colours`);
+
+// ---------------- product pages + sitemap ----------------
+const SITE_URL = 'https://vatrinastyle.github.io/vatrina-preview/';
+const shell = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+mkdirSync(new URL('../p/', import.meta.url), { recursive: true });
+for (const p of ordered) {
+  const url = SITE_URL + 'p/' + p.slug + '.html';
+  const title = esc(p.name) + ' | Vatrina';
+  const desc = esc((p.description || ('من قسم ' + (p.section || '') + ' في ڤاترينا')).slice(0, 150));
+  const page = shell
+    .replace(/<title>[^<]*<\/title>/, '<title>' + title + '</title>')
+    .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + desc + '">')
+    .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + title + '">')
+    .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + desc + '">')
+    .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="' + url + '">')
+    .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + url + '">')
+    .replace('<head>', '<head><base href="../"><script>window.__PRODUCT__=' + JSON.stringify(p.slug) + ';</script>');
+  writeFileSync(new URL('../p/' + p.slug + '.html', import.meta.url), page);
+}
+const urls = ['', 'about.html', 'shipping.html', 'contact.html'].map(u => SITE_URL + u)
+  .concat(ordered.map(p => SITE_URL + 'p/' + p.slug + '.html'));
+writeFileSync(new URL('../sitemap.xml', import.meta.url),
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  urls.map(u => '  <url><loc>' + u + '</loc></url>').join('\n') + '\n</urlset>\n');
+console.log(`pages: ${ordered.length} product pages, sitemap ${urls.length} urls`);

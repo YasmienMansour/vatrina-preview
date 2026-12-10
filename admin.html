@@ -98,10 +98,10 @@ button.mini{padding:.4rem .85rem;font-size:.78rem}
     <p class="lead">مرة واحدة بس. الصق التوكن هنا وهيتخزن على التليفون ده لوحده.</p>
     <div class="card">
       <label class="fld" for="tok">توكن GitHub</label>
-      <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" dir="ltr">
+      <input id="tok" type="password" autocomplete="off" placeholder="ghp_…" dir="ltr">
       <p class="msg" id="tokMsg"></p>
       <button id="tokBtn">حفظ وفتح المنتجات</button>
-      <p class="hint">التوكن لازم يكون Fine-grained ومحدود على ريبو <bdi>vatrina-preview</bdi> بصلاحية <bdi>Contents: Read and write</bdi> بس.</p>
+      <p class="hint">التوكن لازم يكون بصلاحية قراءة وكتابة على محتوى الريبو <bdi>vatrina-preview</bdi> (<bdi>Contents: Read and write</bdi>). التوكن العادي بصلاحية <bdi>public_repo</bdi> كفاية، والتوكن المحدود على الريبو لوحده كفاية كمان.</p>
     </div>
   </section>
 
@@ -129,7 +129,7 @@ button.mini{padding:.4rem .85rem;font-size:.78rem}
 <script>
 (function(){
   'use strict';
-  var OWNER='vatrinastyle', REPO='vatrina-preview', FILE='prices.js', VFILE='variants.js', BRANCH='main';
+  var OWNER='YasmienMansour', REPO='vatrina-preview', FILE='prices.js', VFILE='variants.js', BRANCH='main';
   var K_PIN='vp_admin_pin', K_TOK='vp_admin_token';
   var $=function(id){return document.getElementById(id)};
   var state={catalog:[],original:{},current:{},variants:{},origVariants:{}};

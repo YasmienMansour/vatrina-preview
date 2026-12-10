@@ -180,6 +180,12 @@ body:has(.detail){padding-block-end:4.5rem}
 .detail-vname{font-size:.84rem;color:var(--muted);margin:0}
 .detail-cart .hint-inline[hidden]{display:none!important}
 .detail-cart .hint-inline{display:block;font-size:.74rem;color:#8c2f2f;margin:.45rem 0 0}
+
+.rajab-pause{background:#f7f1e7;border-block:1px solid #e7dcc9;margin:2.2rem 0;padding:2.2rem 1.1rem;text-align:center}
+.rajab-pause .rp-kicker{font-size:.6rem;letter-spacing:.4em;color:#b08d57;margin:0 0 .5rem}
+.rajab-pause h2{font-size:clamp(1.3rem,5.4vw,1.7rem);margin:0 0 .5rem;font-weight:700;color:#3a1b26}
+.rajab-pause p{font-size:.86rem;color:#6f6a63;margin:0 auto;max-width:24rem;line-height:1.9}
+.rajab-pause .rp-link{display:inline-block;margin:.9rem 0 0;font-size:.8rem;color:#5d2b3a;border-bottom:1px solid #c9a98a;padding-bottom:.15rem;text-decoration:none}
 </style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a><p class="site-date" id="site-date"></p></div></footer><script src="prices.js"></script><script src="variants.js"></script><script>const catalog = [
  {
   "slug": "satin-isdal",
@@ -1289,4 +1295,9 @@ count();
 setTimeout(render,60);
 })();
 </script>
+
+<script>(function(){var col=document.querySelector('#content #collection');if(!col)return;
+var s=document.createElement('section');s.className='rajab-pause';
+s.innerHTML='<p class="rp-kicker">رَجَب ١٤٤٨</p><h2>في رجب، خدي وقتك</h2><p>هدوء وسكينة، ولبس على مزاجك. اختاري القطعة اللي تحسّي إنها ليكي.</p><a class="rp-link" href="#collection">شوفي التشكيلة</a>';
+col.parentNode.insertBefore(s,col.nextSibling);})();</script>
 </body></html>

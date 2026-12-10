@@ -135,7 +135,8 @@ body:has(.detail){padding-block-end:4.5rem}
   .crumb{margin-block:.3rem 1.4rem}
   .footer{padding-block:2rem 2.6rem}
 }
-</style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a></div></footer><script src="prices.js"></script><script>const catalog = [
+.site-date{font-size:.74rem;letter-spacing:.08em;color:var(--muted);margin:.9rem 0 0}
+</style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a><p class="site-date" id="site-date"></p></div></footer><script src="prices.js"></script><script>const catalog = [
  {
   "slug": "satin-isdal",
   "name": "إسدال ستان — سكاي بلو ميكس لافندر",
@@ -1056,4 +1057,4 @@ if (product) {
     }
   });
 }
-</script></body></html>
+</script><script>(function(){var el=document.getElementById('site-date');if(!el)return;var d=new Date();try{var h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d);var g=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);el.textContent=h+' · '+g}catch(e){el.textContent=new Intl.DateTimeFormat('ar-EG',{dateStyle:'long'}).format(d)}})();</script></body></html>

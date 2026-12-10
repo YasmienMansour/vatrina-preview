@@ -1,5 +1,92 @@
 const catalog = [
  {
+  "slug": "torky-3099",
+  "name": "بيجامة قطيفة رمادي فضي",
+  "category": "بيجامات",
+  "code": "3099",
+  "description": "قميص بيفتح بأزرار مع ببييه كونتراست وبنطلون، بخطوط طولية. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٨٠ ج.م",
+  "photo": "img/torky-3099-1.jpg",
+  "source": "https://t.me/torkygomla2/6860",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%81%D8%B6%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3053",
+  "name": "بيجامة قطيفة كحلي",
+  "category": "بيجامات",
+  "code": "3053",
+  "description": "قميص كلاسيك بببييه عنابي على الفتحة والجيوب وبنطلون. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٨٠ ج.م",
+  "photo": "img/torky-3053-1.jpg",
+  "source": "https://t.me/torkygomla2/6859",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1035",
+  "name": "سويت شيرت أزرق فاتح",
+  "category": "بيجامات",
+  "code": "1035",
+  "description": "سويت شيرت بتطريز قلب صغير مع بنطلون مستقيم بخطوط طولية فاتحة. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨٠ ج.م",
+  "photo": "img/torky-1035-1.jpg",
+  "source": "https://t.me/torkygomla2/6848",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D8%B2%D8%B1%D9%82%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1095",
+  "name": "سويت شيرت بيج Buongiorno",
+  "category": "بيجامات",
+  "code": "1095",
+  "description": "تطريز Buongiorno كريز مع بنطلون قطن كاروهات بيج. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨٠ ج.م",
+  "photo": "img/torky-1095-1.jpg",
+  "source": "https://t.me/torkygomla2/6847",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A8%D9%8A%D8%AC%20Buongiorno.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2048",
+  "name": "هودي رمادي Love",
+  "category": "بيجامات",
+  "code": "2048",
+  "description": "هودي مطبوع بقلوب ومطرز Love مع بنطلون جوجر رمادي مبرقش. صوف تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٥ ج.م",
+  "photo": "img/torky-2048-1.jpg",
+  "source": "https://t.me/torkygomla2/6845",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20Love.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "543966b7",
   "name": "بجاما ياما ميلتون — كريمي ف روز",
   "category": "بيجامات",
@@ -388,6 +475,40 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "torky-3119",
+  "name": "فستان ماكسي بورجندي",
+  "category": "إسدالات",
+  "code": "3119",
+  "description": "فستان من غير أكمام، فتحة V، دانتيل على الكتف وظهر شفاف. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٠ ج.م",
+  "photo": "img/torky-3119-1.jpg",
+  "source": "https://t.me/torkygomla2/6854",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D8%A7%D9%83%D8%B3%D9%8A%20%D8%A8%D9%88%D8%B1%D8%AC%D9%86%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3120",
+  "name": "فستان ماكسي رمادي مزرق",
+  "category": "إسدالات",
+  "code": "3120",
+  "description": "نفس قصة 3119 بلون رمادي مزرق/سليت. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٠ ج.م",
+  "photo": "img/torky-3120-1.jpg",
+  "source": "https://t.me/torkygomla2/6853",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D8%A7%D9%83%D8%B3%D9%8A%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "satin-isdal",
   "name": "إسدال ستان — سكاي بلو ميكس لافندر",
   "category": "إسدالات",
@@ -762,6 +883,57 @@ const catalog = [
   "photo": "p51",
   "source": "https://vatrina-style-stories.lovable.app/product/61110aac-13bf-40ac-b44e-1e3fa8cf729c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3021",
+  "name": "سِت قطيفة زبدة بورجندي",
+  "category": "أرواب وأطقم",
+  "code": "3021",
+  "description": "توب بفتحة V ولفّة أمامية ورقبة راكبة مع بنطلون مستقيم، لوك سواريه بيتي. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٨٠ ج.م",
+  "photo": "img/torky-3021-1.jpg",
+  "source": "https://t.me/torkygomla2/6864",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%90%D8%AA%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B2%D8%A8%D8%AF%D8%A9%20%D8%A8%D9%88%D8%B1%D8%AC%D9%86%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3078",
+  "name": "طقم تريكو ٣ قطع موكا",
+  "category": "أرواب وأطقم",
+  "code": "3078",
+  "description": "كارديجان طويل بأزرار وتوب داخلي بسيور وبنطلون واسع. تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٠١٠ ج.م",
+  "photo": "img/torky-3078-1.jpg",
+  "source": "https://t.me/torkygomla2/6862",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%D9%85%D9%88%D9%83%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3104",
+  "name": "سِت قطيفة رمادي مجعّد",
+  "category": "أرواب وأطقم",
+  "code": "3104",
+  "description": "توب كم طويل بحواف دانتيل أسود وبنطلون. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٨٠ ج.م",
+  "photo": "img/torky-3104-1.jpg",
+  "source": "https://t.me/torkygomla2/6855",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%90%D8%AA%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%AC%D8%B9%D9%91%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "f86dbb06",

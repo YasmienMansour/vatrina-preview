@@ -136,7 +136,13 @@ body:has(.detail){padding-block-end:4.5rem}
   .footer{padding-block:2rem 2.6rem}
 }
 .site-date{font-size:.74rem;letter-spacing:.08em;color:var(--muted);margin:.9rem 0 0}
-</style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a><p class="site-date" id="site-date"></p></div></footer><script src="prices.js"></script><script>const catalog = [
+
+.dots{display:flex;gap:.3rem;flex-wrap:wrap;margin:.55rem 0 0;max-width:100%}
+.sw{width:1.5rem;height:1.5rem;min-width:0;border-radius:50%;border:1.5px solid #c4b7a4;background:#fff;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem;line-height:1;color:transparent;-webkit-tap-highlight-color:transparent}
+.sw.on{border:2.5px solid #5d2b3a;color:#5d2b3a;font-weight:700}
+.sw.on::after{content:'\2713'}
+.vname{font-size:.74rem;color:#4a453f;margin:.3rem 0 0;line-height:1.4}
+</style></head><body><a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span>ڤاترينا</span><small>VATRINA</small></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="./#order">طريقة الطلب</a></nav><a class="contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">تواصلي معنا <span aria-hidden="true">↗</span></a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span>ڤاترينا</span><small>VATRINA</small></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><a href="./#order">طريقة الطلب</a><p class="site-date" id="site-date"></p></div></footer><script src="prices.js"></script><script src="variants.js"></script><script>const catalog = [
  {
   "slug": "satin-isdal",
   "name": "إسدال ستان — سكاي بلو ميكس لافندر",
@@ -1032,7 +1038,11 @@ const root = document.querySelector('#content');
 const current = new URLSearchParams(location.search).get('product');
 const product = catalog.find(item => item.slug === current);
 const photo = (p, eager = false) => `<img src="${src(p.photo)}" alt="${p.name}" ${eager ? '' : 'loading="lazy"'} decoding="async">`;
-const card = p => `<article class="card"><a href="?product=${p.slug}"><div class="product-image">${photo(p)}</div><div class="card-copy"><h3>${p.name}</h3><bdi class="price">${p.price}</bdi></div></a></article>`;
+const VAR = window.VARIANTS || {};
+const variantsOf = p => Array.isArray(VAR[p.slug]) ? VAR[p.slug].filter(v => v && v.name) : [];
+const dotsFor = p => { const vs = variantsOf(p); if (vs.length < 2) return '';
+  return `<div class="dots" role="group" aria-label="الألوان">${vs.map((v, i) => `<button type="button" class="sw${i === 0 ? ' on' : ''}" data-vi="${i}" aria-pressed="${i === 0}" aria-label="${v.name}"></button>`).join('')}</div><p class="vname">اللون: ${vs[0].name}</p>` };
+const card = p => `<article class="card" data-slug="${p.slug}"><a href="?product=${p.slug}"><div class="product-image">${photo(p)}</div><div class="card-copy"><h3>${p.name}</h3><bdi class="price">${p.price}</bdi></div></a>${dotsFor(p)}</article>`;
 const order = ['بيجامات', 'إسدالات', 'أطقم منزلية'];
 const groups = order.map(c => ({ c, items: catalog.filter(p => p.category === c) })).filter(g => g.items.length);
 const cats = [['الكل', 'hero'], ...groups.map(g => [g.c, g.items[0].photo])];
@@ -1055,6 +1065,20 @@ if (product) {
       const target = root.querySelector(`.group[data-group="${pick}"]`);
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
+  });
+  root.addEventListener('click', e => {
+    const b = e.target.closest('.sw');
+    if (!b) return;
+    e.preventDefault();
+    const art = b.closest('.card');
+    const vs = art ? variantsOf({ slug: art.dataset.slug }) : [];
+    const v = vs[Number(b.dataset.vi)];
+    if (!v) return;
+    const img = art.querySelector('.product-image img');
+    if (img && v.img) img.src = src(v.img);
+    const nm = art.querySelector('.vname');
+    if (nm) nm.textContent = 'اللون: ' + v.name;
+    for (const s of art.querySelectorAll('.sw')) { const on = s === b; s.classList.toggle('on', on); s.setAttribute('aria-pressed', String(on)); }
   });
 }
 </script><script>(function(){var el=document.getElementById('site-date');if(!el)return;var d=new Date();try{var h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d);var g=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);el.textContent=h+' · '+g}catch(e){el.textContent=new Intl.DateTimeFormat('ar-EG',{dateStyle:'long'}).format(d)}})();</script></body></html>

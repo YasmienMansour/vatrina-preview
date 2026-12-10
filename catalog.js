@@ -11,7 +11,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٥٠٠ ج.م",
   "photo": "p20",
   "source": "https://vatrina-style-stories.lovable.app/product/543966b7-2b1c-4dd9-a3d9-0c4ec735bd7d",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%81%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -28,7 +28,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٥٣٠ ج.م",
   "photo": "p21",
   "source": "https://vatrina-style-stories.lovable.app/product/bd09a6ab-7fdd-42d8-8179-7efc5a82c036",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -45,7 +45,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٥٢٠ ج.م",
   "photo": "p22",
   "source": "https://vatrina-style-stories.lovable.app/product/9fd62bf8-6123-4992-ae28-4cf0bbe71404",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -62,7 +62,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٥٦٠ ج.م",
   "photo": "p23",
   "source": "https://vatrina-style-stories.lovable.app/product/4dc5804c-a22f-4ce8-92d6-c4082997807c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -79,7 +79,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٥٢٠ ج.م",
   "photo": "p24",
   "source": "https://vatrina-style-stories.lovable.app/product/3876fcfe-a071-408e-b35a-77a6acc3ee57",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%89%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -96,7 +96,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٦٤٥ ج.م",
   "photo": "p25",
   "source": "https://vatrina-style-stories.lovable.app/product/236f6943-db80-4810-9d84-450041a602ff",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -113,7 +113,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٦٩٠ ج.م",
   "photo": "p26",
   "source": "https://vatrina-style-stories.lovable.app/product/780b5ec0-cbf8-4bfd-b29f-a186bb15c41b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -130,7 +130,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٦٩٠ ج.م",
   "photo": "p27",
   "source": "https://vatrina-style-stories.lovable.app/product/ad77358b-8fb6-417a-8527-ad9008e755e6",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -147,7 +147,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٤٩٥ ج.م",
   "photo": "p28",
   "source": "https://vatrina-style-stories.lovable.app/product/b1437ba0-d82b-4357-944f-83d0985bb5de",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -161,7 +161,7 @@ const catalog = [
   "sizes": [
    "بيتأكد على واتساب"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٤٠٠ ج.م",
   "photo": "p29",
   "source": "https://vatrina-style-stories.lovable.app/product/ed957f54-4827-4f3e-a300-c360b05eaa69",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -724,7 +724,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٣٧٥ ج.م",
   "photo": "p30",
   "source": "https://vatrina-style-stories.lovable.app/product/7ca27dd4-d968-4c3c-b4ad-ed11c2f3a7f0",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
@@ -826,7 +826,7 @@ const catalog = [
    "XL",
    "XXL"
   ],
-  "price": "السعر على واتساب",
+  "price": "١٬٦٩٠ ج.م",
   "photo": "p42",
   "source": "https://vatrina-style-stories.lovable.app/product/167800be-d000-4365-82ca-d8fa8aecbfba",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A2%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"

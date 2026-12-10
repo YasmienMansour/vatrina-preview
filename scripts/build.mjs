@@ -49,4 +49,4 @@ write('prices.js', 'window.PRICES=' + JSON.stringify(prices) + ';\n');
 write('variants.js', 'window.VARIANTS=' + JSON.stringify(variants) + ';\n');
 write('site.js', 'window.SITE=' + JSON.stringify(doc.site || {}) + ';\nwindow.SECTIONS=' + JSON.stringify(sections) + ';\n');
 console.log(`catalog: ${catalog.length} products, ${sections.length} sections, ${Object.keys(variants).length} with colours`);
-// build check 1796937251
+// build check 1796937321

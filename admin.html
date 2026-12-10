@@ -52,6 +52,14 @@ button.mini{padding:.38rem .8rem;font-size:.76rem}
 .item .acts{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.45rem}
 .badge{display:inline-block;font-size:.66rem;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:.05rem .45rem;color:var(--muted);margin-inline-start:.3rem}
 .badge.off{color:var(--err);border-color:#e6d3d3}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.5rem;font-weight:500;line-height:1.25;color:var(--accent)}
+.stat span{font-size:.72rem;color:var(--muted);letter-spacing:.03em}
+.stat.wide{grid-column:1 / -1}
+.chart{display:flex;align-items:flex-end;gap:3px;height:70px;margin:.7rem 0 0}
+.chart i{flex:1;background:rgba(93,43,58,.16);border-radius:3px 3px 0 0;min-height:2px}
+.chart i.on{background:var(--accent)}
 .savebar{position:fixed;inset-inline:0;bottom:0;background:rgba(253,252,250,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:.75rem 1.1rem calc(.75rem + env(safe-area-inset-bottom));z-index:20}
 .savebar .inner{max-width:34rem;margin:0 auto;display:flex;align-items:center;gap:.7rem}
 .savebar .count{font-size:.76rem;color:var(--muted);flex:1}
@@ -171,12 +179,12 @@ button.mini{padding:.38rem .8rem;font-size:.76rem}
 
     <div id="pane-stats" class="hidden">
       <h1>الزوار</h1>
-      <p class="lead">عدّاد الزوار جاهز من ناحية الكود، بس لسه مش مفعّل.</p>
-      <div class="card">
-        <p class="hint" style="margin-top:0">التفعيل محتاج حساب خدمة من جوجل بصلاحية قراءة على Google Analytics بس، ومن غير أي بطاقة أو خدمة مدفوعة. المفتاح بيتخزن في إعدادات الريبو المشفّرة، ومش بيوصل للصفحة ولا لأي حد.</p>
-        <p class="hint">لحد ما التفعيل يتم، الأرقام متاحة من Google Analytics مباشرة:
-          <br><a href="https://analytics.google.com/analytics/web/#/a419995543p569080611/realtime/overview" target="_blank" rel="noopener" dir="ltr" style="color:var(--accent);word-break:break-all">analytics.google.com · Realtime</a>
-          <br><a href="https://analytics.google.com/analytics/web/#/a419995543p569080611/reports/start" target="_blank" rel="noopener" dir="ltr" style="color:var(--accent);word-break:break-all">analytics.google.com · Reports</a>
+      <p class="lead">أرقام حقيقية من Google Analytics، بتتحدّث أول ما تفتحي التبويب.</p>
+      <div id="statsBox"><p class="hint">بجيب الأرقام…</p></div>
+      <div class="card" style="margin-top:1rem">
+        <p class="hint" style="margin-top:0">آخر تحديث: <span id="statsWhen">—</span> · <a href="#" id="statsRefresh" style="color:var(--accent)">حدّثي الأرقام</a> · <a href="#" id="statsChange" style="color:var(--muted)">تغيير الكود</a></p>
+        <p class="hint">لو ظهر خطأ، الأرقام موجودة دايماً على
+          <a href="https://analytics.google.com/analytics/web/#/a419995543p569080611/reports/intelligenthome" target="_blank" rel="noopener" style="color:var(--accent)">Google Analytics</a>.
         </p>
       </div>
     </div>
@@ -222,6 +230,8 @@ button.mini{padding:.38rem .8rem;font-size:.76rem}
   var $=function(id){return document.getElementById(id)};
   var state={doc:null,orig:null,token:null,q:'',tab:'products'};
   var edit={idx:-1,p:null};
+  var STATS_URL='https://script.google.com/macros/s/AKfycbxhLNc4il-JNpSF-TCGf58JYXt7EO5PG7ihb4HMC7vaJ6darGYSVIb2C_u4QcOYQB8qFg/exec';
+  var K_CODE='vp_stats_code';
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
@@ -319,7 +329,66 @@ button.mini{padding:.38rem .8rem;font-size:.76rem}
     Array.prototype.forEach.call($('tabs').children,function(b){b.classList.toggle('on',b.dataset.tab===t)});
     ['products','sections','copy','stats'].forEach(function(n){$('pane-'+n).classList.toggle('hidden',n!==t)});
     $('savebar').classList.toggle('hidden',t==='stats');
+    if(t==='stats')loadStats();
   }
+
+  /* ---------- stats ---------- */
+  function statsHtml(d){
+    var t=d.totals||{},td=d.today||{},l7=0,max=1;
+    (d.last7||[]).forEach(function(r){l7+=(r.users||0)});
+    (d.series||[]).forEach(function(r){if((r.users||0)>max)max=r.users});
+    var bars=(d.series||[]).map(function(r){
+      var h=Math.round(((r.users||0)/max)*66)+2;
+      return '<i class="'+((r.users||0)?'on':'')+'" style="height:'+h+'px"></i>';
+    }).join('');
+    var days=ar(d.days||28);
+    var pend=d.pending?'<p class="hint" style="margin:.6rem 0 0">جوجل لسه بيجمّع أرقام النهاردة، فاللي ظاهر هو عدد الموجودين دلوقتي. الأرقام اليومية بتظهر بعد شوية ساعات.</p>':'';
+    return '<div class="stats">'
+      +'<div class="stat"><b>'+ar(td.users||0)+'</b><span>زوار النهاردة</span></div>'
+      +'<div class="stat"><b>'+ar(d.realtime>0?d.realtime:0)+'</b><span>موجودين دلوقتي</span></div>'
+      +'<div class="stat"><b>'+ar(l7)+'</b><span>زوار آخر ٧ أيام</span></div>'
+      +'<div class="stat"><b>'+ar(t.users||0)+'</b><span>زوار آخر '+days+' يوم</span></div>'
+      +'<div class="stat wide"><b>'+ar(t.sessions||0)+'</b><span>جلسات · '+ar(t.views||0)+' مشاهدة صفحة (آخر '+days+' يوم)</span>'
+      +((d.series&&d.series.length)?'<div class="chart">'+bars+'</div>':'')+'</div>'
+      +'</div>'+pend;
+  }
+  function statsSetup(err){
+    var box=$('statsBox');if(!box)return;
+    box.innerHTML='<div class="card" style="margin:0">'
+      +'<label class="fld" for="statsCode">كود الزوار</label>'
+      +'<input id="statsCode" type="text" dir="ltr" inputmode="latin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="xxxx-xxxx" style="text-align:center;letter-spacing:.12em">'
+      +'<div class="row" style="margin-top:.7rem"><button id="statsSave">حفظ واعرض الأرقام</button></div>'
+      +'<p class="hint">الكود بيتكتب مرة واحدة على الموبايل ده وبيفضل محفوظ. مش موجود في كود الصفحة ولا بيتبعت لأي حد.</p>'
+      +(err?'<p class="msg err">'+esc(err)+'</p>':'')
+      +'</div>';
+    $('statsSave').onclick=function(){
+      var v=($('statsCode').value||'').trim().toLowerCase().replace(/\s+/g,'');
+      if(v.length<6){alert('الكود ٦ حروف على الأقل.');return}
+      localStorage.setItem(K_CODE,v);
+      loadStats();
+    };
+    $('statsCode').addEventListener('keydown',function(e){if(e.key==='Enter')$('statsSave').click()});
+  }
+  function loadStats(){
+    var box=$('statsBox');if(!box)return;
+    var code=localStorage.getItem(K_CODE);
+    if(!code){statsSetup();return}
+    box.innerHTML='<p class="hint">بجيب الأرقام…</p>';
+    var u=STATS_URL+'?code='+encodeURIComponent(code)+'&days=28&_='+Date.now();
+    fetch(u,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+      if(d&&d.ok===false&&d.error==='unauthorized'){localStorage.removeItem(K_CODE);statsSetup('الكود مش مقبول. جرّبي تاني.');return}
+      if(!d||!d.ok)throw new Error((d&&d.error)||'رد غير متوقع');
+      box.innerHTML=statsHtml(d);
+      try{$('statsWhen').textContent=new Date(d.updated).toLocaleString('ar-EG')}catch(e2){$('statsWhen').textContent='—'}
+    }).catch(function(e){
+      box.innerHTML='<p class="msg err">مش قادرة أجيب الأرقام دلوقتي ('+esc(e.message||e)+').</p>';
+    });
+  }
+  document.addEventListener('click',function(e){
+    var id=e.target&&e.target.id;
+    if(id==='statsRefresh'){e.preventDefault();loadStats()}
+    if(id==='statsChange'){e.preventDefault();localStorage.removeItem(K_CODE);statsSetup()}
+  });
   $('tabs').addEventListener('click',function(e){
     var b=e.target.closest('button[data-tab]');if(!b)return;setTab(b.dataset.tab);
   });

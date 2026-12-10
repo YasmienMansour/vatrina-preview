@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>إدارة الأسعار · ڤاترينا</title>
+<style>
+:root{--ink:#1c1a17;--muted:#6f6a63;--line:#e7e1d8;--bg:#fdfcfa;--soft:#f7f3ec;--accent:#5d2b3a;--gold:#b08d57;--ok:#2f6b4f;--err:#8c2f2f}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Tajawal","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:34rem;margin:0 auto;padding:1.4rem 1.1rem 7rem}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.1rem .9rem;border-bottom:1px solid var(--line)}
+.wordmark{display:flex;flex-direction:column;line-height:1.1;text-decoration:none;color:inherit}
+.wordmark span{font-size:1.15rem;letter-spacing:.02em}
+.wordmark small{font-size:.55rem;letter-spacing:.34em;color:var(--muted)}
+.tag{font-size:.72rem;letter-spacing:.14em;color:var(--muted)}
+h1{font-size:1.35rem;font-weight:500;margin:.2rem 0 .4rem}
+p.lead{color:var(--muted);font-size:.9rem;margin:0 0 1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.1rem;margin:0 0 1rem}
+label.fld{display:block;font-size:.8rem;color:var(--muted);letter-spacing:.04em;margin:0 0 .4rem}
+input[type=password],input[type=text],input[type=number]{width:100%;padding:.75rem .85rem;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;color:var(--ink)}
+input:focus{outline:2px solid rgba(93,43,58,.25);outline-offset:1px}
+button{font:inherit;cursor:pointer;border-radius:999px;border:1px solid transparent;padding:.7rem 1.3rem;background:var(--accent);color:#fff}
+button.ghost{background:transparent;color:var(--accent);border-color:var(--line)}
+button:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:.6rem;flex-wrap:wrap}
+.msg{font-size:.85rem;margin:.8rem 0 0;min-height:1.4rem}
+.msg.ok{color:var(--ok)}.msg.err{color:var(--err)}
+.hint{font-size:.78rem;color:var(--muted);margin:.7rem 0 0;line-height:1.8}
+.group-head{display:flex;align-items:baseline;justify-content:space-between;margin:1.6rem 0 .5rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+.group-head h2{font-size:.95rem;font-weight:500;margin:0;letter-spacing:.02em}
+.group-head small{font-size:.72rem;color:var(--muted)}
+.item{display:grid;grid-template-columns:1fr 6.2rem;gap:.7rem;align-items:center;padding:.65rem 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item .name{font-size:.86rem;line-height:1.5}
+.item .name em{display:block;font-style:normal;font-size:.72rem;color:var(--muted)}
+.item input[type=number]{text-align:center;padding:.5rem .4rem;font-size:.9rem}
+.savebar{position:fixed;inset-inline:0;bottom:0;background:rgba(253,252,250,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:.8rem 1.1rem calc(.8rem + env(safe-area-inset-bottom))}
+.savebar .inner{max-width:34rem;margin:0 auto;display:flex;align-items:center;gap:.8rem}
+.savebar .count{font-size:.78rem;color:var(--muted);flex:1}
+.hidden{display:none!important}
+.bar{display:flex;align-items:center;justify-content:center;gap:.6rem;background:var(--soft);color:#6b5a45;border-bottom:1px solid #e9ddc7;font-size:.72rem;letter-spacing:.14em;padding:.55rem 1rem}
+</style>
+</head>
+<body>
+<div class="bar">إدارة ڤاترينا<span aria-hidden="true">·</span>الأسعار فقط</div>
+<header class="top">
+  <a class="wordmark" href="./"><span>ڤاترينا</span><small>VATRINA</small></a>
+  <span class="tag" id="whoami">صفحة الإدارة</span>
+</header>
+
+<main class="wrap">
+
+  <!-- ١ · تعيين كلمة السر أول مرة -->
+  <section id="setup" class="hidden">
+    <h1>كلمة سر الصفحة</h1>
+    <p class="lead">أول مرة بس. هتتخزن على التليفون ده لوحده، ومش هتتبعت لأي مكان.</p>
+    <div class="card">
+      <label class="fld" for="pin1">كلمة السر (٤ أرقام أو أكتر)</label>
+      <input id="pin1" type="password" inputmode="numeric" autocomplete="new-password" placeholder="••••">
+      <div style="height:.8rem"></div>
+      <label class="fld" for="pin2">تأكيد كلمة السر</label>
+      <input id="pin2" type="password" inputmode="numeric" autocomplete="new-password" placeholder="••••">
+      <p class="msg" id="setupMsg"></p>
+      <button id="setupBtn">حفظ وفتح الصفحة</button>
+      <p class="hint">كلمة السر دي قفل للصفحة على تليفونك، مش حماية لحساب GitHub. الصلاحية الحقيقية بتيجي من التوكن اللي في الخطوة اللي بعدها.</p>
+    </div>
+  </section>
+
+  <!-- ٢ · الدخول -->
+  <section id="lock" class="hidden">
+    <h1>ادخلي كلمة السر</h1>
+    <p class="lead">صفحة إدارة الأسعار.</p>
+    <div class="card">
+      <label class="fld" for="pin">كلمة السر</label>
+      <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" placeholder="••••">
+      <p class="msg" id="lockMsg"></p>
+      <button id="lockBtn">دخول</button>
+    </div>
+  </section>
+
+  <!-- ٣ · التوكن -->
+  <section id="token" class="hidden">
+    <h1>ربط الصفحة بالريبو</h1>
+    <p class="lead">مرة واحدة بس. الصق التوكن هنا وهيتخزن على التليفون ده لوحده.</p>
+    <div class="card">
+      <label class="fld" for="tok">توكن GitHub</label>
+      <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" dir="ltr">
+      <p class="msg" id="tokMsg"></p>
+      <button id="tokBtn">حفظ وفتح المنتجات</button>
+      <p class="hint">التوكن لازم يكون Fine-grained ومحدود على ريبو <bdi>vatrina-preview</bdi> بصلاحية <bdi>Contents: Read and write</bdi> بس.</p>
+    </div>
+  </section>
+
+  <!-- ٤ · المنتجات -->
+  <section id="panel" class="hidden">
+    <h1>أسعار المنتجات</h1>
+    <p class="lead">عدّلي السعر بأرقام إنجليزي. سيبيه فاضي لو القطعة من غير سعر.</p>
+    <div id="list"></div>
+    <p class="msg" id="saveMsg"></p>
+    <div class="row" style="margin-top:1.2rem">
+      <button class="ghost" id="relinkBtn">تغيير التوكن</button>
+      <button class="ghost" id="logoutBtn">قفل الصفحة</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="savebar hidden" id="savebar">
+  <div class="inner">
+    <span class="count" id="changeCount">مفيش تغييرات</span>
+    <button id="saveBtn" disabled>حفظ التعديلات</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var OWNER='YasmienMansour', REPO='vatrina-preview', FILE='prices.js', BRANCH='main';
+  var K_PIN='vp_admin_pin', K_TOK='vp_admin_token';
+  var $=function(id){return document.getElementById(id)};
+  var state={catalog:[],original:{},current:{}};
+
+  function show(id){['setup','lock','token','panel'].forEach(function(s){$(s).classList.toggle('hidden',s!==id)});$('savebar').classList.toggle('hidden',id!=='panel')}
+  function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('')})}
+
+  function boot(){
+    if(!localStorage.getItem(K_PIN)){show('setup');return}
+    show('lock');
+  }
+
+  $('setupBtn').onclick=function(){
+    var a=$('pin1').value.trim(), b=$('pin2').value.trim();
+    if(a.length<4){$('setupMsg').className='msg err';$('setupMsg').textContent='كلمة السر ٤ حروف/أرقام على الأقل.';return}
+    if(a!==b){$('setupMsg').className='msg err';$('setupMsg').textContent='التأكيد مش مطابق.';return}
+    sha(a).then(function(h){localStorage.setItem(K_PIN,h);$('pin1').value='';$('pin2').value='';afterUnlock()})
+  };
+
+  $('lockBtn').onclick=function(){
+    sha($('pin').value.trim()).then(function(h){
+      if(h===localStorage.getItem(K_PIN)){$('pin').value='';afterUnlock()}
+      else{$('lockMsg').className='msg err';$('lockMsg').textContent='كلمة السر غلط.'}
+    })
+  };
+
+  function afterUnlock(){
+    $('whoami').textContent='داخلة';
+    if(!localStorage.getItem(K_TOK)){show('token');return}
+    show('panel');loadCatalog();
+  }
+
+  $('tokBtn').onclick=function(){
+    var t=$('tok').value.trim();
+    if(t.length<20){$('tokMsg').className='msg err';$('tokMsg').textContent='التوكن قصير — انسخيه كامل.';return}
+    localStorage.setItem(K_TOK,t);$('tok').value='';$('tokMsg').textContent='';show('panel');loadCatalog();
+  };
+
+  $('relinkBtn').onclick=function(){localStorage.removeItem(K_TOK);show('token')};
+  $('logoutBtn').onclick=function(){$('whoami').textContent='صفحة الإدارة';boot()};
+
+  function loadCatalog(){
+    $('list').innerHTML='<p class="hint">بنحمّل المنتجات…</p>';
+    fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(txt){
+      var m=txt.match(/const catalog = (\[[\s\S]*?\]);\nconst A=/);
+      if(!m)throw new Error('catalog');
+      state.catalog=JSON.parse(m[1]);
+      return fetch(FILE,{cache:'no-store'});
+    }).then(function(r){return r.ok?r.text():''}).then(function(js){
+      var map={};
+      var mm=js.match(/window\.PRICES\s*=\s*(\{[\s\S]*\});/);
+      if(mm){try{map=JSON.parse(mm[1])}catch(e){}}
+      state.catalog.forEach(function(p){
+        var v=Object.prototype.hasOwnProperty.call(map,p.slug)?map[p.slug]:null;
+        state.original[p.slug]=(typeof v==='number')?v:null;
+      });
+      state.current=JSON.parse(JSON.stringify(state.original));
+      render();
+    }).catch(function(){ $('list').innerHTML='<p class="msg err">مش قادرة أحمّل المنتجات. جرّبي تحديث الصفحة.</p>' });
+  }
+
+  function render(){
+    var groups={},order=[];
+    state.catalog.forEach(function(p){
+      if(!groups[p.category]){groups[p.category]=[];order.push(p.category)}
+      groups[p.category].push(p);
+    });
+    var html='';
+    order.forEach(function(c){
+      html+='<div class="group-head"><h2>'+esc(c)+'</h2><small>'+groups[c].length+' قطعة</small></div>';
+      groups[c].forEach(function(p){
+        var v=state.current[p.slug];
+        html+='<div class="item"><div class="name">'+esc(p.name)+'<em>'+esc(p.slug)+'</em></div>'+
+          '<input type="number" inputmode="numeric" min="0" step="10" data-slug="'+esc(p.slug)+'" value="'+(v==null?'':v)+'" placeholder="—"></div>';
+      });
+    });
+    $('list').innerHTML=html;
+    $('list').querySelectorAll('input[data-slug]').forEach(function(inp){
+      inp.addEventListener('input',function(){
+        var s=inp.dataset.slug, raw=inp.value.trim();
+        state.current[s]= raw===''?null:Math.max(0,parseInt(raw,10)||0);
+        updateCount();
+      });
+    });
+    updateCount();
+  }
+
+  function changes(){
+    var out={};
+    Object.keys(state.current).forEach(function(s){
+      if(state.current[s]!==state.original[s])out[s]=state.current[s];
+    });
+    return out;
+  }
+
+  function updateCount(){
+    var n=Object.keys(changes()).length;
+    $('changeCount').textContent = n? (n+' تعديل') : 'مفيش تغييرات';
+    $('saveBtn').disabled = n===0;
+  }
+
+  $('saveBtn').onclick=function(){
+    var tok=localStorage.getItem(K_TOK); if(!tok)return;
+    var diff=changes(); if(!Object.keys(diff).length)return;
+    var all={}; Object.keys(state.current).forEach(function(s){all[s]=state.current[s]});
+    var body='window.PRICES='+JSON.stringify(all)+';\n';
+    var b64=btoa(unescape(encodeURIComponent(body)));
+    var api='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+FILE;
+    $('saveBtn').disabled=true; msg('بنحفظ…','');
+    fetch(api+'?ref='+BRANCH,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}})
+      .then(function(r){ if(r.status===404)return {sha:null}; if(!r.ok)throw new Error('read '+r.status); return r.json() })
+      .then(function(j){
+        return fetch(api,{method:'PUT',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'},
+          body:JSON.stringify({message:'تحديث الأسعار من صفحة الإدارة',content:b64,branch:BRANCH,sha:j.sha||undefined})});
+      })
+      .then(function(r){ if(!r.ok)throw new Error('write '+r.status); return r.json() })
+      .then(function(){
+        state.original=JSON.parse(JSON.stringify(state.current));
+        updateCount();
+        msg('اتحفظت ✓ الموقع بيتحدّث في دقيقة تقريباً.','ok');
+      })
+      .catch(function(e){
+        updateCount();
+        var t=String(e.message||e);
+        if(t.indexOf('401')>-1)msg('التوكن مش مقبول. جرّبي «تغيير التوكن».','err');
+        else if(t.indexOf('403')>-1)msg('التوكن مالوش صلاحية كتابة على الريبو.','err');
+        else msg('مش اتحفظ. جرّبي تاني.','err');
+      });
+  };
+
+  function msg(t,c){$('saveMsg').className='msg '+(c||'');$('saveMsg').textContent=t}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+  boot();
+})();
+</script>
+</body>
+</html>

@@ -2288,6 +2288,265 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "prayer-royal-black",
+  "name": "طقم صلاة كريب رويال — أسود بنقشة خريفية",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال كريب رويال + طرحة شيفون + سجادة مبطنة + سبحة + شنطة.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "١٬٢٥٠ ج.م",
+  "photo": "img/prayer-royal-black-1.jpg",
+  "photos": [
+   "img/prayer-royal-black-1.jpg",
+   "img/prayer-royal-black-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26018",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%AE%D8%B1%D9%8A%D9%81%D9%8A%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-royal-purple",
+  "name": "طقم صلاة كريب رويال — بنفسجي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال كريب رويال + طرحة شيفون + سجادة مبطنة + سبحة + شنطة.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "١٬٢٥٠ ج.م",
+  "photo": "img/prayer-royal-purple-1.jpg",
+  "photos": [
+   "img/prayer-royal-purple-1.jpg",
+   "img/prayer-royal-purple-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26077",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-royal-purple-white",
+  "name": "طقم صلاة كريب رويال — بنفسجي بطرحة بيضاء",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال كريب رويال + طرحة شيفون + سجادة مبطنة + سبحة + شنطة.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "١٬٢٥٠ ج.م",
+  "photo": "img/prayer-royal-purple-white-1.jpg",
+  "photos": [
+   "img/prayer-royal-purple-white-1.jpg",
+   "img/prayer-royal-purple-white-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26077",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%A8%D8%B7%D8%B1%D8%AD%D8%A9%20%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-rose",
+  "name": "طقم صلاة ستان أرماني — وردي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-rose-1.jpg",
+  "photos": [
+   "img/prayer-satin-rose-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-gold",
+  "name": "طقم صلاة ستان أرماني — ذهبي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-gold-1.jpg",
+  "photos": [
+   "img/prayer-satin-gold-1.jpg",
+   "img/prayer-satin-gold-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%B0%D9%87%D8%A8%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-coral",
+  "name": "طقم صلاة ستان أرماني — كورال",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-coral-1.jpg",
+  "photos": [
+   "img/prayer-satin-coral-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D9%83%D9%88%D8%B1%D8%A7%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-black",
+  "name": "طقم صلاة ستان أرماني — أسود بذهبي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-black-1.jpg",
+  "photos": [
+   "img/prayer-satin-black-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D8%B0%D9%87%D8%A8%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-navy",
+  "name": "طقم صلاة ستان أرماني — كحلي فضي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-navy-1.jpg",
+  "photos": [
+   "img/prayer-satin-navy-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D9%83%D8%AD%D9%84%D9%8A%20%D9%81%D8%B6%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-green",
+  "name": "طقم صلاة ستان أرماني — أخضر",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-green-1.jpg",
+  "photos": [
+   "img/prayer-satin-green-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-white-blue",
+  "name": "طقم صلاة ستان أرماني — أبيض بأزرق",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-white-blue-1.jpg",
+  "photos": [
+   "img/prayer-satin-white-blue-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D8%A3%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-silver",
+  "name": "طقم صلاة ستان أرماني — فضي",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-silver-1.jpg",
+  "photos": [
+   "img/prayer-satin-silver-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D9%81%D8%B6%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-mint",
+  "name": "طقم صلاة ستان أرماني — مينت",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-mint-1.jpg",
+  "photos": [
+   "img/prayer-satin-mint-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D9%85%D9%8A%D9%86%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-white-butterfly",
+  "name": "طقم صلاة ستان أرماني — أبيض بفراشات",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-white-butterfly-1.jpg",
+  "photos": [
+   "img/prayer-satin-white-butterfly-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25925",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D9%81%D8%B1%D8%A7%D8%B4%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-champagne",
+  "name": "طقم صلاة ستان أرماني — شامبانيا",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-champagne-1.jpg",
+  "photos": [
+   "img/prayer-satin-champagne-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25965",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%B4%D8%A7%D9%85%D8%A8%D8%A7%D9%86%D9%8A%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-turquoise",
+  "name": "طقم صلاة ستان أرماني — تركواز",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال ستان حرير + سجادة مبطنة سفنج ستانيه + شنطة + سبحة. تلبيس لحد ١٢٠ كيلو.",
+  "sizes": [
+   "Free Size — تلبيس لحد ١٢٠ كيلو"
+  ],
+  "price": "١٬١٥٠ ج.م",
+  "photo": "img/prayer-satin-turquoise-1.jpg",
+  "photos": [
+   "img/prayer-satin-turquoise-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25965",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "bt-2128",
   "name": "طقم مادو هوم قطيفة — بني",
   "category": "أرواب وأطقم",

@@ -1,5 +1,961 @@
 const catalog = [
  {
+  "slug": "bt-2126",
+  "name": "بيجامة أفِيما قطيفة — وردي وموف",
+  "category": "بيجامات",
+  "code": "BT-2126",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٤٣ ج.م",
+  "photo": "img/bt-2126-1.jpg",
+  "photos": [
+   "img/bt-2126-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4211",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%D9%88%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2139",
+  "name": "بيجامة أفِيما قطيفة — بني غامق",
+  "category": "بيجامات",
+  "code": "BT-2139",
+  "description": "قطعتين: قميص وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٩ ج.م",
+  "photo": "img/bt-2139-1.jpg",
+  "photos": [
+   "img/bt-2139-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4210",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2152",
+  "name": "بيجامة أفِيما قطيفة — نبيتي · قميص مخملي",
+  "category": "بيجامات",
+  "code": "BT-2152",
+  "description": "قطعتين: قميص وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٩ ج.م",
+  "photo": "img/bt-2152-1.jpg",
+  "photos": [
+   "img/bt-2152-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4209",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%C2%B7%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%85%D8%AE%D9%85%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2140",
+  "name": "بيجامة مادو هوم قطيفة — أسود بنقشة",
+  "category": "بيجامات",
+  "code": "BT-2140",
+  "description": "قطعتين: هودي وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٩٣ ج.م",
+  "photo": "img/bt-2140-1.jpg",
+  "photos": [
+   "img/bt-2140-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4208",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3149",
+  "name": "بيجامة أفِيما قطيفة — كريمي منقّط",
+  "category": "بيجامات",
+  "code": "BT-3149",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٠٢ ج.م",
+  "photo": "img/bt-3149-1.jpg",
+  "photos": [
+   "img/bt-3149-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4207",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%85%D9%86%D9%82%D9%91%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1111",
+  "name": "بيجامة ياما ميلتون — وردي بطبعات",
+  "category": "بيجامات",
+  "code": "BT-1111",
+  "description": "قطعتين: توب وبنطلون. ميلتون ناعم، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-1111-1.jpg",
+  "photos": [
+   "img/bt-1111-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4202",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1112",
+  "name": "بيجامة ياما ميلتون — وردي وأسود",
+  "category": "بيجامات",
+  "code": "BT-1112",
+  "description": "قطعتين: توب وبنطلون. ميلتون ناعم، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٣٣ ج.م",
+  "photo": "img/bt-1112-1.jpg",
+  "photos": [
+   "img/bt-1112-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4203",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%D9%88%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1113",
+  "name": "بيجامة ياما ميلتون — بيج بطبعات",
+  "category": "بيجامات",
+  "code": "BT-1113",
+  "description": "قطعتين: توب وبنطلون. ميلتون ناعم، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٢٠ ج.م",
+  "photo": "img/bt-1113-1.jpg",
+  "photos": [
+   "img/bt-1113-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4204",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1115",
+  "name": "بيجامة ياما ميلتون — أبيض بمطبوعات",
+  "category": "بيجامات",
+  "code": "BT-1115",
+  "description": "قطعتين: قميص وبنطلون. ميلتون ناعم، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٩ ج.م",
+  "photo": "img/bt-1115-1.jpg",
+  "photos": [
+   "img/bt-1115-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4205",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1116",
+  "name": "بيجامة ياما ميلتون — أبيض بطبعات",
+  "category": "بيجامات",
+  "code": "BT-1116",
+  "description": "قطعتين: توب وبنطلون. ميلتون ناعم، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٢٠ ج.م",
+  "photo": "img/bt-1116-1.jpg",
+  "photos": [
+   "img/bt-1116-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4206",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2137",
+  "name": "بيجامة مادو هوم قطيفة — أسود · قميص مخملي",
+  "category": "بيجامات",
+  "code": "BT-2137",
+  "description": "قطعتين: قميص وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٣٣ ج.م",
+  "photo": "img/bt-2137-1.jpg",
+  "photos": [
+   "img/bt-2137-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4196",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%C2%B7%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%85%D8%AE%D9%85%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3104",
+  "name": "بيجامة أفِيما قطيفة — موف بمطبوعة",
+  "category": "بيجامات",
+  "code": "BT-3104",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٨٩ ج.م",
+  "photo": "img/bt-3104-1.jpg",
+  "photos": [
+   "img/bt-3104-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4187",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%85%D9%88%D9%81%20%D8%A8%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3108",
+  "name": "بيجامة أفِيما قطيفة — تركواز بمطبوعة",
+  "category": "بيجامات",
+  "code": "BT-3108",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٨٩ ج.م",
+  "photo": "img/bt-3108-1.jpg",
+  "photos": [
+   "img/bt-3108-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4192",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2%20%D8%A8%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3153",
+  "name": "بيجامة أفِيما قطيفة — أخضر فاتح",
+  "category": "بيجامات",
+  "code": "BT-3153",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٣٣ ج.م",
+  "photo": "img/bt-3153-1.jpg",
+  "photos": [
+   "img/bt-3153-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4201",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2119",
+  "name": "بيجامة مادو هوم تريكو — أسود · هودي",
+  "category": "بيجامات",
+  "code": "BT-2119",
+  "description": "قطعتين: هودي وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٥٣ ج.م",
+  "photo": "img/bt-2119-1.jpg",
+  "photos": [
+   "img/bt-2119-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4179",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%C2%B7%20%D9%87%D9%88%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2142",
+  "name": "بيجامة مادو هوم تريكو — بيج · توب مطبوع",
+  "category": "بيجامات",
+  "code": "BT-2142",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٦٣ ج.م",
+  "photo": "img/bt-2142-1.jpg",
+  "photos": [
+   "img/bt-2142-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4182",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2149",
+  "name": "بيجامة مادو هوم تريكو — نبيتي · بولو",
+  "category": "بيجامات",
+  "code": "BT-2149",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨١٨ ج.م",
+  "photo": "img/bt-2149-1.jpg",
+  "photos": [
+   "img/bt-2149-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4177",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%C2%B7%20%D8%A8%D9%88%D9%84%D9%88.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2155",
+  "name": "بيجامة مادو هوم تريكو — أزرق فاتح بنقشة",
+  "category": "بيجامات",
+  "code": "BT-2155",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٢ ج.م",
+  "photo": "img/bt-2155-1.jpg",
+  "photos": [
+   "img/bt-2155-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4181",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A3%D8%B2%D8%B1%D9%82%20%D9%81%D8%A7%D8%AA%D8%AD%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2161",
+  "name": "بيجامة مادو هوم قطيفة — أسود · توب بفتحة",
+  "category": "بيجامات",
+  "code": "BT-2161",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٠٢ ج.م",
+  "photo": "img/bt-2161-1.jpg",
+  "photos": [
+   "img/bt-2161-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4176",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D8%A8%D9%81%D8%AA%D8%AD%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3110",
+  "name": "بيجامة أفِيما قطيفة — نبيتي بطبعات",
+  "category": "بيجامات",
+  "code": "BT-3110",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٣٥ ج.م",
+  "photo": "img/bt-3110-1.jpg",
+  "photos": [
+   "img/bt-3110-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4169",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3112",
+  "name": "بيجامة أفِيما قطيفة — نبيتي · بقلب مطبوع",
+  "category": "بيجامات",
+  "code": "BT-3112",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٠٠ ج.م",
+  "photo": "img/bt-3112-1.jpg",
+  "photos": [
+   "img/bt-3112-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4170",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%C2%B7%20%D8%A8%D9%82%D9%84%D8%A8%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3148",
+  "name": "بيجامة أفِيما قطيفة — أبيض منقّط",
+  "category": "بيجامات",
+  "code": "BT-3148",
+  "description": "قطعتين: قميص وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٣٥ ج.م",
+  "photo": "img/bt-3148-1.jpg",
+  "photos": [
+   "img/bt-3148-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4175",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%85%D9%86%D9%82%D9%91%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3150",
+  "name": "بيجامة أفِيما قطيفة — زيتي",
+  "category": "بيجامات",
+  "code": "BT-3150",
+  "description": "قطعتين: توب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٠٠ ج.م",
+  "photo": "img/bt-3150-1.jpg",
+  "photos": [
+   "img/bt-3150-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4173",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B2%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2102",
+  "name": "بيجامة مادو هوم تريكو — بيج بنقشة",
+  "category": "بيجامات",
+  "code": "BT-2102",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٧ ج.م",
+  "photo": "img/bt-2102-1.jpg",
+  "photos": [
+   "img/bt-2102-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4165",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2103",
+  "name": "بيجامة مادو هوم تريكو — بني بنقشة · توب متقاطع",
+  "category": "بيجامات",
+  "code": "BT-2103",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٧ ج.م",
+  "photo": "img/bt-2103-1.jpg",
+  "photos": [
+   "img/bt-2103-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4147",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D9%85%D8%AA%D9%82%D8%A7%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2104",
+  "name": "بيجامة مادو هوم تريكو — رمادي مائل للأزرق",
+  "category": "بيجامات",
+  "code": "BT-2104",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٣٢ ج.م",
+  "photo": "img/bt-2104-1.jpg",
+  "photos": [
+   "img/bt-2104-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4155",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D8%A3%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2107",
+  "name": "بيجامة مادو هوم تريكو — وردي",
+  "category": "بيجامات",
+  "code": "BT-2107",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٦٢ ج.م",
+  "photo": "img/bt-2107-1.jpg",
+  "photos": [
+   "img/bt-2107-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4156",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2108",
+  "name": "بيجامة مادو هوم تريكو — بني بنقشة · توب بأزرار",
+  "category": "بيجامات",
+  "code": "BT-2108",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٥٦ ج.م",
+  "photo": "img/bt-2108-1.jpg",
+  "photos": [
+   "img/bt-2108-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4160",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D8%A8%D8%A3%D8%B2%D8%B1%D8%A7%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2109",
+  "name": "بيجامة مادو هوم تريكو — بني · كروب توب",
+  "category": "بيجامات",
+  "code": "BT-2109",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٥٦ ج.م",
+  "photo": "img/bt-2109-1.jpg",
+  "photos": [
+   "img/bt-2109-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4161",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%C2%B7%20%D9%83%D8%B1%D9%88%D8%A8%20%D8%AA%D9%88%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2116",
+  "name": "بيجامة مادو هوم تريكو — بيج · توب سادة",
+  "category": "بيجامات",
+  "code": "BT-2116",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٠٢ ج.م",
+  "photo": "img/bt-2116-1.jpg",
+  "photos": [
+   "img/bt-2116-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4146",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D8%B3%D8%A7%D8%AF%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2117",
+  "name": "بيجامة مادو هوم تريكو — نبيتي · جاكيت بسحاب",
+  "category": "بيجامات",
+  "code": "BT-2117",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٩٨ ج.م",
+  "photo": "img/bt-2117-1.jpg",
+  "photos": [
+   "img/bt-2117-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4154",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%C2%B7%20%D8%AC%D8%A7%D9%83%D9%8A%D8%AA%20%D8%A8%D8%B3%D8%AD%D8%A7%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2120",
+  "name": "بيجامة مادو هوم تريكو — أزرق بنقشة",
+  "category": "بيجامات",
+  "code": "BT-2120",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٤٩ ج.م",
+  "photo": "img/bt-2120-1.jpg",
+  "photos": [
+   "img/bt-2120-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4150",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A3%D8%B2%D8%B1%D9%82%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2125",
+  "name": "بيجامة مادو هوم تريكو — بني · توب بقلب",
+  "category": "بيجامات",
+  "code": "BT-2125",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٨ ج.م",
+  "photo": "img/bt-2125-1.jpg",
+  "photos": [
+   "img/bt-2125-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4164",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D8%A8%D9%82%D9%84%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2132",
+  "name": "بيجامة مادو هوم تريكو — نبيتي · توب بسحاب",
+  "category": "بيجامات",
+  "code": "BT-2132",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٩٩ ج.م",
+  "photo": "img/bt-2132-1.jpg",
+  "photos": [
+   "img/bt-2132-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4151",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%C2%B7%20%D8%AA%D9%88%D8%A8%20%D8%A8%D8%B3%D8%AD%D8%A7%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2135",
+  "name": "بيجامة مادو هوم تريكو — أسود · توب",
+  "category": "بيجامات",
+  "code": "BT-2135",
+  "description": "قطعتين: توب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٤٣ ج.م",
+  "photo": "img/bt-2135-1.jpg",
+  "photos": [
+   "img/bt-2135-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4149",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%C2%B7%20%D8%AA%D9%88%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3062",
+  "name": "بيجامة قطيفة مضلع — أسود",
+  "category": "بيجامات",
+  "code": "3062",
+  "description": "قطعتين: قميص وشورت. قطيفة مضلّعة، مقاسات من S إلى 2XL.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٢ ج.م",
+  "photo": "img/torky-3062-1.jpg",
+  "photos": [
+   "img/torky-3062-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6830",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%85%D8%B6%D9%84%D8%B9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3106",
+  "name": "بيجامة قطيفة مضلع — نبيتي",
+  "category": "بيجامات",
+  "code": "3106",
+  "description": "قطعتين: قميص وشورت. قطيفة مضلّعة، مقاسات من S إلى 2XL.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٢ ج.م",
+  "photo": "img/torky-3106-1.jpg",
+  "photos": [
+   "img/torky-3106-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6832",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%85%D8%B6%D9%84%D8%B9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3107",
+  "name": "بيجامة قطيفة مضلع — بني",
+  "category": "بيجامات",
+  "code": "3107",
+  "description": "قطعتين: قميص وشورت. قطيفة مضلّعة، مقاسات من S إلى 2XL.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٢ ج.م",
+  "photo": "img/torky-3107-1.jpg",
+  "photos": [
+   "img/torky-3107-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6831",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%85%D8%B6%D9%84%D8%B9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3100",
+  "name": "بيجامة قطيفة بورجندي مخطط",
+  "category": "بيجامات",
+  "code": "3100",
+  "description": "قطيفة زبدة نبيتي/بورجندي بخطوط مخملية وياقة دانتيل.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3100-1.jpg",
+  "photos": [
+   "img/torky-3100-1.jpg",
+   "img/torky-3100-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6858",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%B1%D8%AC%D9%86%D8%AF%D9%8A%20%D9%85%D8%AE%D8%B7%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3063",
+  "name": "بيجامة قطيفة سوداء بقميص مخطط",
+  "category": "بيجامات",
+  "code": "3063",
+  "description": "بنطلون قطيفة سوداء + قميص مخرم بخطوط، أزرار لؤلؤ. قطيفة مضلع.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3063-1.jpg",
+  "photos": [
+   "img/torky-3063-1.jpg",
+   "img/torky-3063-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6851",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B3%D9%88%D8%AF%D8%A7%D8%A1%20%D8%A8%D9%82%D9%85%D9%8A%D8%B5%20%D9%85%D8%AE%D8%B7%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3109",
+  "name": "بيجامة قطيفة بني شوكولاتة بقميص مخطط",
+  "category": "بيجامات",
+  "code": "3109",
+  "description": "نفس موديل 3063 بلون بني. قطيفة مضلع.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3109-1.jpg",
+  "photos": [
+   "img/torky-3109-1.jpg",
+   "img/torky-3109-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6850",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9%20%D8%A8%D9%82%D9%85%D9%8A%D8%B5%20%D9%85%D8%AE%D8%B7%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3108",
+  "name": "بيجامة قطيفة نبيتي بقميص مخطط",
+  "category": "بيجامات",
+  "code": "3108",
+  "description": "نفس موديل 3063 بلون نبيتي/بورجندي. قطيفة مضلع.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3108-1.jpg",
+  "photos": [
+   "img/torky-3108-1.jpg",
+   "img/torky-3108-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6849",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D9%82%D9%85%D9%8A%D8%B5%20%D9%85%D8%AE%D8%B7%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1058",
+  "name": "بيجامة قطن ريب بيج بفيونكات",
+  "category": "بيجامات",
+  "code": "1058",
+  "description": "قميص وبنطلون بيج/أوف وايت مخطط ريب بنقشة فيونكات. قطن ريب.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-1058-1.jpg",
+  "photos": [
+   "img/torky-1058-1.jpg",
+   "img/torky-1058-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6842",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%86%20%D8%B1%D9%8A%D8%A8%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D9%81%D9%8A%D9%88%D9%86%D9%83%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2088",
+  "name": "بيجامة بيضاء بفيونكات زرقاء",
+  "category": "بيجامات",
+  "code": "2088",
+  "description": "قميص وبنطلون أبيض بنقشة فيونكات زرقاء وحدود أزرق. قطن مضلع.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-2088-1.jpg",
+  "photos": [
+   "img/torky-2088-1.jpg",
+   "img/torky-2088-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6839",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%20%D8%A8%D9%81%D9%8A%D9%88%D9%86%D9%83%D8%A7%D8%AA%20%D8%B2%D8%B1%D9%82%D8%A7%D8%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2022",
+  "name": "بيجامة بيج بنقشة زهور بني",
+  "category": "بيجامات",
+  "code": "2022",
+  "description": "قميص وبنطلون بيج بنقشة زهور كبيرة بني/أسود، ربط خصر. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2022-1.jpg",
+  "photos": [
+   "img/torky-2022-1.jpg",
+   "img/torky-2022-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6837",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%B2%D9%87%D9%88%D8%B1%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1071",
+  "name": "بيجامة بيج بفيونكات وخطوط بني",
+  "category": "بيجامات",
+  "code": "1071",
+  "description": "قميص وبنطلون بيج بخطوط وردية وبراويز دانتيل. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-1071-1.jpg",
+  "photos": [
+   "img/torky-1071-1.jpg",
+   "img/torky-1071-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6822",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D9%81%D9%8A%D9%88%D9%86%D9%83%D8%A7%D8%AA%20%D9%88%D8%AE%D8%B7%D9%88%D8%B7%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1044",
+  "name": "بيجامة قطن ريب وردي بفيونكات",
+  "category": "بيجامات",
+  "code": "1044",
+  "description": "قميص وبنطلون وردي ريب بنقشة فيونكات وردي. قطن ريب.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-1044-1.jpg",
+  "photos": [
+   "img/torky-1044-1.jpg",
+   "img/torky-1044-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6815",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%86%20%D8%B1%D9%8A%D8%A8%20%D9%88%D8%B1%D8%AF%D9%8A%20%D8%A8%D9%81%D9%8A%D9%88%D9%86%D9%83%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "torky-3099",
   "name": "بيجامة قطيفة رمادي فضي",
   "category": "بيجامات",
@@ -14,6 +970,10 @@ const catalog = [
   ],
   "price": "١٬٤٨٠ ج.م",
   "photo": "img/torky-3099-1.jpg",
+  "photos": [
+   "img/torky-3099-1.jpg",
+   "img/torky-3099-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6860",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%81%D8%B6%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -32,6 +992,10 @@ const catalog = [
   ],
   "price": "١٬٤٨٠ ج.م",
   "photo": "img/torky-3053-1.jpg",
+  "photos": [
+   "img/torky-3053-1.jpg",
+   "img/torky-3053-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6859",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -49,6 +1013,10 @@ const catalog = [
   ],
   "price": "١٬٢٨٠ ج.م",
   "photo": "img/torky-1035-1.jpg",
+  "photos": [
+   "img/torky-1035-1.jpg",
+   "img/torky-1035-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6848",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D8%B2%D8%B1%D9%82%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -66,6 +1034,10 @@ const catalog = [
   ],
   "price": "١٬٢٨٠ ج.م",
   "photo": "img/torky-1095-1.jpg",
+  "photos": [
+   "img/torky-1095-1.jpg",
+   "img/torky-1095-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6847",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A8%D9%8A%D8%AC%20Buongiorno.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -83,6 +1055,10 @@ const catalog = [
   ],
   "price": "١٬٤١٥ ج.م",
   "photo": "img/torky-2048-1.jpg",
+  "photos": [
+   "img/torky-2048-1.jpg",
+   "img/torky-2048-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6845",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20Love.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -100,6 +1076,7 @@ const catalog = [
   ],
   "price": "١٬٥٠٠ ج.م",
   "photo": "p20",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/543966b7-2b1c-4dd9-a3d9-0c4ec735bd7d",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%81%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -117,6 +1094,7 @@ const catalog = [
   ],
   "price": "١٬٥٣٠ ج.م",
   "photo": "p21",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/bd09a6ab-7fdd-42d8-8179-7efc5a82c036",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -134,6 +1112,7 @@ const catalog = [
   ],
   "price": "١٬٥٢٠ ج.م",
   "photo": "p22",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/9fd62bf8-6123-4992-ae28-4cf0bbe71404",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -151,6 +1130,7 @@ const catalog = [
   ],
   "price": "١٬٥٦٠ ج.م",
   "photo": "p23",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/4dc5804c-a22f-4ce8-92d6-c4082997807c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -168,6 +1148,7 @@ const catalog = [
   ],
   "price": "١٬٥٢٠ ج.م",
   "photo": "p24",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/3876fcfe-a071-408e-b35a-77a6acc3ee57",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%89%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -185,6 +1166,7 @@ const catalog = [
   ],
   "price": "١٬٦٤٥ ج.م",
   "photo": "p25",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/236f6943-db80-4810-9d84-450041a602ff",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -202,6 +1184,7 @@ const catalog = [
   ],
   "price": "١٬٦٩٠ ج.م",
   "photo": "p26",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/780b5ec0-cbf8-4bfd-b29f-a186bb15c41b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -219,6 +1202,7 @@ const catalog = [
   ],
   "price": "١٬٦٩٠ ج.م",
   "photo": "p27",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/ad77358b-8fb6-417a-8527-ad9008e755e6",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -236,6 +1220,7 @@ const catalog = [
   ],
   "price": "١٬٤٩٥ ج.م",
   "photo": "p28",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/b1437ba0-d82b-4357-944f-83d0985bb5de",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -250,6 +1235,7 @@ const catalog = [
   ],
   "price": "١٬٤٠٠ ج.م",
   "photo": "p29",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/ed957f54-4827-4f3e-a300-c360b05eaa69",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -267,6 +1253,7 @@ const catalog = [
   ],
   "price": "١٬٢٥٠ ج.م",
   "photo": "p31",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/912b63c9-026d-4afd-8400-09c68b34c7b2",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -284,6 +1271,7 @@ const catalog = [
   ],
   "price": "١٬٨٠٠ ج.م",
   "photo": "p32",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/bd43afc6-647c-419a-8f30-c07660563ce3",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -301,6 +1289,7 @@ const catalog = [
   ],
   "price": "١٬٤٥٠ ج.م",
   "photo": "p33",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/ad6b284b-4894-460b-b739-94a870fca21c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -318,6 +1307,7 @@ const catalog = [
   ],
   "price": "١٬٧٥٠ ج.م",
   "photo": "p34",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/a675c1d9-c041-41b0-843d-bcff3ab249e2",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%C2%B7%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%A2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -335,6 +1325,7 @@ const catalog = [
   ],
   "price": "١٬٣٢٠ ج.م",
   "photo": "p35",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/007b4c1a-23c7-40b9-8c95-4b4c1b4529f4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D8%A8%D9%8A%D8%AC%20%D9%85%D9%88%D8%B1%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -352,6 +1343,7 @@ const catalog = [
   ],
   "price": "١٬٨٥٠ ج.م",
   "photo": "p37",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/d51a46f7-af5b-4b56-95cb-2aef5e003144",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -369,6 +1361,7 @@ const catalog = [
   ],
   "price": "١٬٣٥٠ ج.م",
   "photo": "p39",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/6c05cbe8-0653-43c0-8ca9-0ab45266cff9",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%85%D8%BA%D8%A8%D9%91%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -386,6 +1379,7 @@ const catalog = [
   ],
   "price": "١٬٨٥٠ ج.م",
   "photo": "p41",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/e3d59cac-549e-46da-a493-d4bfef0a6db4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -403,6 +1397,7 @@ const catalog = [
   ],
   "price": "١٬٣٠٠ ج.م",
   "photo": "p43",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/5751efa0-334f-4529-990d-6557838ae2f8",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AC%D9%86%D8%B2%D8%A7%D8%B1%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -420,6 +1415,7 @@ const catalog = [
   ],
   "price": "٢٬٢٠٠ ج.م",
   "photo": "p44",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/08c3c59b-458e-48e8-a4f7-a0c9dd5cce58",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -437,6 +1433,7 @@ const catalog = [
   ],
   "price": "٢٬٢٠٠ ج.م",
   "photo": "p45",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/6c6e8c5a-58a2-4f22-9329-1116f7174019",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -454,6 +1451,7 @@ const catalog = [
   ],
   "price": "١٬٥٠٠ ج.م",
   "photo": "p47",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/bcff9b73-1a07-45cd-8d9b-c5b490191d88",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -471,8 +1469,255 @@ const catalog = [
   ],
   "price": "١٬٢٠٠ ج.م",
   "photo": "p49",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/56e622b1-e62c-442e-ba43-2496f8e1ccb9",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3145",
+  "name": "إسدال أفِيما قطيفة — أخضر زيتي",
+  "category": "إسدالات",
+  "code": "BT-3145",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٧٧ ج.م",
+  "photo": "img/bt-3145-1.jpg",
+  "photos": [
+   "img/bt-3145-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4212",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%B2%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2136",
+  "name": "إسدال مادو هوم قطيفة — أسود",
+  "category": "إسدالات",
+  "code": "BT-2136",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨١٩ ج.م",
+  "photo": "img/bt-2136-1.jpg",
+  "photos": [
+   "img/bt-2136-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4197",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3151",
+  "name": "إسدال أفِيما قطيفة — أخضر فاتح",
+  "category": "إسدالات",
+  "code": "BT-3151",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-3151-1.jpg",
+  "photos": [
+   "img/bt-3151-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4198",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3109",
+  "name": "إسدال أفِيما قطيفة — نبيتي بطبعات",
+  "category": "إسدالات",
+  "code": "BT-3109",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٣٣ ج.م",
+  "photo": "img/bt-3109-1.jpg",
+  "photos": [
+   "img/bt-3109-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4171",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3146",
+  "name": "إسدال أفِيما قطيفة — روز",
+  "category": "إسدالات",
+  "code": "BT-3146",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٤ ج.م",
+  "photo": "img/bt-3146-1.jpg",
+  "photos": [
+   "img/bt-3146-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4172",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3147",
+  "name": "إسدال أفِيما قطيفة — أبيض منقّط",
+  "category": "إسدالات",
+  "code": "BT-3147",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-3147-1.jpg",
+  "photos": [
+   "img/bt-3147-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4174",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%85%D9%86%D9%82%D9%91%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2134",
+  "name": "إسدال مادو هوم تريكو — رمادي",
+  "category": "إسدالات",
+  "code": "BT-2134",
+  "description": "قطعة واحدة طويلة. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٠٦٩ ج.م",
+  "photo": "img/bt-2134-1.jpg",
+  "photos": [
+   "img/bt-2134-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4158",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3068",
+  "name": "فستان ماكسي قطيفة نبيتي مجعّد",
+  "category": "إسدالات",
+  "code": "3068",
+  "description": "فستان ماكسي قطيفة نبيتي بنقشة مجعّدة، فتحة أمامية وظهر شبك. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٢ ج.م",
+  "photo": "img/torky-3068-1.jpg",
+  "photos": [
+   "img/torky-3068-1.jpg",
+   "img/torky-3068-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6852",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D8%A7%D9%83%D8%B3%D9%8A%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D9%85%D8%AC%D8%B9%D9%91%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-post6829",
+  "name": "قميص نوم طويل قطيفة بوبَرَة روز بدانتيل",
+  "category": "إسدالات",
+  "code": "post6829",
+  "description": "قميص نوم طويل روز/موف بياقة دانتيل وفتحة أمامية؛ الكود مش مطبوع على الصورة. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٩ ج.م",
+  "photo": "img/torky-post6829-1.jpg",
+  "photos": [
+   "img/torky-post6829-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6829",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9%20%D8%B1%D9%88%D8%B2%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3092",
+  "name": "فستان قطيفة نبيتي بحواف دانتيل",
+  "category": "إسدالات",
+  "code": "3092",
+  "description": "فستان/روب قطيفة طويل نبيتي بحواف دانتيل أسود على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3092-1.jpg",
+  "photos": [
+   "img/torky-3092-1.jpg",
+   "img/torky-3092-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6812",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3091",
+  "name": "فستان قطيفة أسود بحواف تطريز",
+  "category": "إسدالات",
+  "code": "3091",
+  "description": "فستان/روب قطيفة طويل أسود بحواف دانتيل/تطريز على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3091-1.jpg",
+  "photos": [
+   "img/torky-3091-1.jpg",
+   "img/torky-3091-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6809",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2044",
+  "name": "فستان تريكو بقلنسوة مخطط رمادي",
+  "category": "إسدالات",
+  "code": "2044",
+  "description": "فستان تريكو بقلنسوة رمادي وأبيض مخطط. صوف تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٠٠٦ ج.م",
+  "photo": "img/torky-2044-1.jpg",
+  "photos": [
+   "img/torky-2044-1.jpg",
+   "img/torky-2044-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6801",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D8%A8%D9%82%D9%84%D9%86%D8%B3%D9%88%D8%A9%20%D9%85%D8%AE%D8%B7%D8%B7%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "torky-3119",
@@ -488,6 +1733,10 @@ const catalog = [
   ],
   "price": "١٬٢٠٠ ج.م",
   "photo": "img/torky-3119-1.jpg",
+  "photos": [
+   "img/torky-3119-1.jpg",
+   "img/torky-3119-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6854",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D8%A7%D9%83%D8%B3%D9%8A%20%D8%A8%D9%88%D8%B1%D8%AC%D9%86%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -505,6 +1754,10 @@ const catalog = [
   ],
   "price": "١٬٢٠٠ ج.م",
   "photo": "img/torky-3120-1.jpg",
+  "photos": [
+   "img/torky-3120-1.jpg",
+   "img/torky-3120-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6853",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D8%A7%D9%83%D8%B3%D9%8A%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -519,6 +1772,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p1",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/6ac98a47-6587-4e62-81ce-b43f47a6c724",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B3%D9%83%D8%A7%D9%8A%20%D8%A8%D9%84%D9%88%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -533,6 +1787,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p2",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/98facf97-3996-479f-a016-a7786368f62e",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A8%D9%84%D9%88%20%D8%AC%D9%8A%D9%86%D8%B2%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -547,6 +1802,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p3",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/f02343fb-5b06-4402-9fbd-339a6566194f",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%AC%D8%B1%D9%8A%D8%AC%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%88%D9%85%D9%88%D9%81%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D8%B2%D9%87%D9%88%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -561,6 +1817,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p4",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/4d6a4319-2883-4e62-9e31-6c501675cf0e",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%84%D8%A8%D9%86%D9%8A%20%D8%A8%D8%A7%D8%B3%D8%AA%D9%8A%D9%84%20%D9%85%D9%8A%D9%83%D8%B3%20%D8%A8%D9%8A%D9%86%D9%83%20%D8%A8%D9%86%D9%82%D8%B4%D9%87.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -578,6 +1835,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p5",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/4405de71-b039-4197-8c50-2c7f25008bea",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%85%D9%8A%D9%83%D8%B3%20%D8%B2%D9%8A%D8%AA%D9%8A%20%D9%88%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D9%88%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%20%D8%A8%D9%86%D9%82%D9%88%D8%B4.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -596,6 +1854,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p6",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/998c9444-32a1-45fc-b870-1097312112fc",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%83%D9%88%D8%A7%20%D9%85%D9%8A%D9%86%D8%AA%20%D9%81%D8%A7%D8%AA%D8%AD%20%D8%AC%D8%AF%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -614,6 +1873,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p7",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/66816dd4-0295-4c86-b8fa-5d13bd0189bb",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B0%D9%87%D8%A8%D9%8A%20%D8%B4%D8%A7%D9%85%D8%A8%D9%8A%D9%86%20%D8%AF%D8%A7%D9%81%D8%A6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -632,6 +1892,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p8",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/663c3652-34a2-4dda-920f-30bf047cc13a",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%83%D8%AD%D9%84%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%D9%85%D9%86%D9%82%D9%88%D8%B4%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -650,6 +1911,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p9",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/7745b572-3f44-48aa-96ba-542dd2c33f0b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -668,6 +1930,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p10",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/91c14b78-9cf2-4189-9410-c6e0b2c2a301",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%B9%D8%A7%D8%AC%D9%8A%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -686,6 +1949,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p11",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/c73d854e-abcc-4038-a8cb-2bae693e07f4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%AA%D8%A7%D9%88%D8%A8%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D8%A8%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -704,6 +1968,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p12",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/c5e92b34-8005-47ad-a753-07ac9927061b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D8%A7%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -722,6 +1987,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p13",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/a8e5efb1-6fb9-485d-aa5f-22e8f305f26c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -740,6 +2006,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p14",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/399b1dbc-f62d-4a99-b68b-8ec182fca813",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%85%D9%88%D9%81%20%D8%B1%D9%88%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -758,6 +2025,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p15",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/4de04e9f-db73-481e-8dcb-e4c693996738",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%B2%D8%B1%D9%82%20%D8%B3%D9%85%D8%A7%D9%88%D9%89%20%D8%B1%D9%88%D8%B2%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D9%88%D8%B1%D8%AF%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -776,6 +2044,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p16",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/749b62d2-f358-4628-9429-3d1a86b76134",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D8%B1%D9%88%D8%B2%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D9%88%D8%B1%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -794,6 +2063,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p17",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/cea41401-4765-463a-a08a-11f5afd62427",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -812,6 +2082,7 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p18",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/c268d05e-d66e-4b4b-9678-775ea5bbfe76",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -830,8 +2101,137 @@ const catalog = [
   ],
   "price": "٨٠٠ ج.م",
   "photo": "p19",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/aa1ad54d-53fb-46e5-9e16-515ce759bcaf",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3052",
+  "name": "عباية قطيفة بنفسجي موف بدانتيل",
+  "category": "عبايات",
+  "code": "3052",
+  "description": "قطيفة موف/بنفسجي ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3052-1.jpg",
+  "photos": [
+   "img/torky-3052-1.jpg",
+   "img/torky-3052-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6828",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D9%85%D9%88%D9%81%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3098",
+  "name": "عباية قطيفة بني شوكولاتة بدانتيل",
+  "category": "عبايات",
+  "code": "3098",
+  "description": "قطيفة بني ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3098-1.jpg",
+  "photos": [
+   "img/torky-3098-1.jpg",
+   "img/torky-3098-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6827",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3097",
+  "name": "عباية قطيفة نبيتي بدانتيل وردي",
+  "category": "عبايات",
+  "code": "3097",
+  "description": "قطيفة نبيتي/بورجندي بدانتيل وردي على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3097-1.jpg",
+  "photos": [
+   "img/torky-3097-1.jpg",
+   "img/torky-3097-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6826",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3096",
+  "name": "عباية قطيفة أسود بدانتيل",
+  "category": "عبايات",
+  "code": "3096",
+  "description": "قطيفة سوداء بدانتيل أسود على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3096-1.jpg",
+  "photos": [
+   "img/torky-3096-1.jpg",
+   "img/torky-3096-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6825",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3093",
+  "name": "عباية قطيفة بني بحواف دانتيل",
+  "category": "عبايات",
+  "code": "3093",
+  "description": "فستان/روب قطيفة طويل بني بحواف دانتيل بيج على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3093-1.jpg",
+  "photos": [
+   "img/torky-3093-1.jpg",
+   "img/torky-3093-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6811",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3051",
+  "name": "عباية قطيفة نبيتي بحواف دانتيل رمادي",
+  "category": "عبايات",
+  "code": "3051",
+  "description": "فستان/روب قطيفة طويل نبيتي بحواف دانتيل رمادي على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3051-1.jpg",
+  "photos": [
+   "img/torky-3051-1.jpg",
+   "img/torky-3051-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6810",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "7ca27dd4",
@@ -847,6 +2247,7 @@ const catalog = [
   ],
   "price": "١٬٣٧٥ ج.م",
   "photo": "p30",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/7ca27dd4-d968-4c3c-b4ad-ed11c2f3a7f0",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -864,6 +2265,7 @@ const catalog = [
   ],
   "price": "١٬٧٠٠ ج.م",
   "photo": "p48",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/afb53f4f-7b2d-4ad4-ad1d-ea93ce89e2be",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -881,8 +2283,1324 @@ const catalog = [
   ],
   "price": "١٬٤٠٠ ج.م",
   "photo": "p51",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/61110aac-13bf-40ac-b44e-1e3fa8cf729c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2128",
+  "name": "طقم مادو هوم قطيفة — بني",
+  "category": "أرواب وأطقم",
+  "code": "BT-2128",
+  "description": "٣ قطع: روب وتوب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬١٥٠ ج.م",
+  "photo": "img/bt-2128-1.jpg",
+  "photos": [
+   "img/bt-2128-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4193",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2138",
+  "name": "طقم مادو هوم قطيفة — أخضر",
+  "category": "أرواب وأطقم",
+  "code": "BT-2138",
+  "description": "قطعتين: روب وقميص. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨١٩ ج.م",
+  "photo": "img/bt-2138-1.jpg",
+  "photos": [
+   "img/bt-2138-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4195",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2154",
+  "name": "طقم مادو هوم قطيفة — أخضر غامق",
+  "category": "أرواب وأطقم",
+  "code": "BT-2154",
+  "description": "٣ قطع: روب وتوب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬١٥٠ ج.م",
+  "photo": "img/bt-2154-1.jpg",
+  "photos": [
+   "img/bt-2154-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4194",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3101",
+  "name": "طقم أفِيما قطيفة — بنفسجي · روب وقميص طويل",
+  "category": "أرواب وأطقم",
+  "code": "BT-3101",
+  "description": "قطعتين: روب وقميص طويل. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٢٠٩ ج.م",
+  "photo": "img/bt-3101-1.jpg",
+  "photos": [
+   "img/bt-3101-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4184",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%88%D9%82%D9%85%D9%8A%D8%B5%20%D8%B7%D9%88%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3102",
+  "name": "طقم أفِيما قطيفة — بنفسجي · ٣ قطع",
+  "category": "أرواب وأطقم",
+  "code": "BT-3102",
+  "description": "٣ قطع: روب وتوب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٩١٤ ج.م",
+  "photo": "img/bt-3102-1.jpg",
+  "photos": [
+   "img/bt-3102-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4185",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%C2%B7%20%D9%A3%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3103",
+  "name": "طقم أفِيما قطيفة — بنفسجي · روب وقميص قصير",
+  "category": "أرواب وأطقم",
+  "code": "BT-3103",
+  "description": "قطعتين: روب وقميص قصير. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٩ ج.م",
+  "photo": "img/bt-3103-1.jpg",
+  "photos": [
+   "img/bt-3103-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4186",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%88%D9%82%D9%85%D9%8A%D8%B5%20%D9%82%D8%B5%D9%8A%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3105",
+  "name": "طقم أفِيما قطيفة — تركواز · روب وقميص طويل",
+  "category": "أرواب وأطقم",
+  "code": "BT-3105",
+  "description": "قطعتين: روب وقميص طويل. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٢٠٩ ج.م",
+  "photo": "img/bt-3105-1.jpg",
+  "photos": [
+   "img/bt-3105-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4188",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%88%D9%82%D9%85%D9%8A%D8%B5%20%D8%B7%D9%88%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3106",
+  "name": "طقم أفِيما قطيفة — تركواز · ٣ قطع",
+  "category": "أرواب وأطقم",
+  "code": "BT-3106",
+  "description": "٣ قطع: روب وتوب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٩١٤ ج.م",
+  "photo": "img/bt-3106-1.jpg",
+  "photos": [
+   "img/bt-3106-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4189",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2%20%C2%B7%20%D9%A3%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3107",
+  "name": "طقم أفِيما قطيفة — تركواز · روب وقميص قصير",
+  "category": "أرواب وأطقم",
+  "code": "BT-3107",
+  "description": "قطعتين: روب وقميص قصير. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٨٩ ج.م",
+  "photo": "img/bt-3107-1.jpg",
+  "photos": [
+   "img/bt-3107-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4190",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%88%D9%82%D9%85%D9%8A%D8%B5%20%D9%82%D8%B5%D9%8A%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3152",
+  "name": "روب أفِيما قطيفة — أخضر فاتح",
+  "category": "أرواب وأطقم",
+  "code": "BT-3152",
+  "description": "روب قطعة واحدة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٩١ ج.م",
+  "photo": "img/bt-3152-1.jpg",
+  "photos": [
+   "img/bt-3152-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4199",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3155",
+  "name": "طقم أفِيما قطيفة — أخضر فاتح",
+  "category": "أرواب وأطقم",
+  "code": "BT-3155",
+  "description": "قطعتين: روب وبنطلون. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٩٣ ج.م",
+  "photo": "img/bt-3155-1.jpg",
+  "photos": [
+   "img/bt-3155-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4200",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2151",
+  "name": "طقم مادو هوم تريكو — أزرق فاتح",
+  "category": "أرواب وأطقم",
+  "code": "BT-2151",
+  "description": "٣ قطع: كارديجان وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨٩٠ ج.م",
+  "photo": "img/bt-2151-1.jpg",
+  "photos": [
+   "img/bt-2151-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4178",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A3%D8%B2%D8%B1%D9%82%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2156",
+  "name": "طقم مادو هوم تريكو — بيج · روب وبنطلون مطبوع",
+  "category": "أرواب وأطقم",
+  "code": "BT-2156",
+  "description": "٣ قطع: روب وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨١٢ ج.م",
+  "photo": "img/bt-2156-1.jpg",
+  "photos": [
+   "img/bt-2156-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4180",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3111",
+  "name": "روب أفِيما قطيفة — نبيتي بطبعات",
+  "category": "أرواب وأطقم",
+  "code": "BT-3111",
+  "description": "روب قطعة واحدة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٧٢ ج.م",
+  "photo": "img/bt-3111-1.jpg",
+  "photos": [
+   "img/bt-3111-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4168",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2110",
+  "name": "طقم مادو هوم تريكو — رمادي · روب ٣ قطع",
+  "category": "أرواب وأطقم",
+  "code": "BT-2110",
+  "description": "٣ قطع: روب وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٩٠١ ج.م",
+  "photo": "img/bt-2110-1.jpg",
+  "photos": [
+   "img/bt-2110-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4157",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%A3%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2112",
+  "name": "طقم مادو هوم تريكو — بيج · روب لمّاع",
+  "category": "أرواب وأطقم",
+  "code": "BT-2112",
+  "description": "٣ قطع: روب وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٠٧٨ ج.م",
+  "photo": "img/bt-2112-1.jpg",
+  "photos": [
+   "img/bt-2112-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4148",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D9%84%D9%85%D9%91%D8%A7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2114",
+  "name": "طقم مادو هوم تريكو — رمادي · روب بطبعات",
+  "category": "أرواب وأطقم",
+  "code": "BT-2114",
+  "description": "٣ قطع: روب وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٠٧٨ ج.م",
+  "photo": "img/bt-2114-1.jpg",
+  "photos": [
+   "img/bt-2114-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4159",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%C2%B7%20%D8%B1%D9%88%D8%A8%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2118",
+  "name": "طقم مادو هوم تريكو — بيج · كارديجان وبنطلون",
+  "category": "أرواب وأطقم",
+  "code": "BT-2118",
+  "description": "٣ قطع: كارديجان وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨١٨ ج.م",
+  "photo": "img/bt-2118-1.jpg",
+  "photos": [
+   "img/bt-2118-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4163",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D9%83%D8%A7%D8%B1%D8%AF%D9%8A%D8%AC%D8%A7%D9%86%20%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2124",
+  "name": "طقم مادو هوم تريكو — بيج · كارديجان وتوب",
+  "category": "أرواب وأطقم",
+  "code": "BT-2124",
+  "description": "٣ قطع: كارديجان وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٦٢ ج.م",
+  "photo": "img/bt-2124-1.jpg",
+  "photos": [
+   "img/bt-2124-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4152",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%C2%B7%20%D9%83%D8%A7%D8%B1%D8%AF%D9%8A%D8%AC%D8%A7%D9%86%20%D9%88%D8%AA%D9%88%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2127",
+  "name": "طقم مادو هوم تريكو — رمادي مائل للأزرق",
+  "category": "أرواب وأطقم",
+  "code": "BT-2127",
+  "description": "قطعتين: روب وقميص. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٠١٣ ج.م",
+  "photo": "img/bt-2127-1.jpg",
+  "photos": [
+   "img/bt-2127-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4162",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D8%A3%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2133",
+  "name": "طقم مادو هوم تريكو — رمادي · كارديجان طويل",
+  "category": "أرواب وأطقم",
+  "code": "BT-2133",
+  "description": "٣ قطع: كارديجان وتوب وبنطلون. تريكو صوف، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٢٠٨ ج.م",
+  "photo": "img/bt-2133-1.jpg",
+  "photos": [
+   "img/bt-2133-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4153",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%C2%B7%20%D9%83%D8%A7%D8%B1%D8%AF%D9%8A%D8%AC%D8%A7%D9%86%20%D8%B7%D9%88%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3076",
+  "name": "طقم تريكو مضلع سيدج بهود وأزرار خشبية",
+  "category": "أرواب وأطقم",
+  "code": "3076",
+  "description": "ريب تريكو أخضر سيدج، هود وأزرار خشبية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٤٢ ج.م",
+  "photo": "img/torky-3076-1.jpg",
+  "photos": [
+   "img/torky-3076-1.jpg",
+   "img/torky-3076-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6861",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%85%D8%B6%D9%84%D8%B9%20%D8%B3%D9%8A%D8%AF%D8%AC%20%D8%A8%D9%87%D9%88%D8%AF%20%D9%88%D8%A3%D8%B2%D8%B1%D8%A7%D8%B1%20%D8%AE%D8%B4%D8%A8%D9%8A%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3061",
+  "name": "طقم قطيفة مجعّد نبيتي بدانتيل أسود",
+  "category": "أرواب وأطقم",
+  "code": "3061",
+  "description": "قطيفة نبيتي نقشة مجعّدة، دانتيل أسود على الكتف وظهر V. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3061-1.jpg",
+  "photos": [
+   "img/torky-3061-1.jpg",
+   "img/torky-3061-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6857",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%85%D8%AC%D8%B9%D9%91%D8%AF%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3105",
+  "name": "طقم قطيفة مجعّد بنفسجي بدانتيل أسود",
+  "category": "أرواب وأطقم",
+  "code": "3105",
+  "description": "قطيفة بنفسجي/برقوقي نقشة مجعّدة، دانتيل أسود على الكتف وظهر V. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3105-1.jpg",
+  "photos": [
+   "img/torky-3105-1.jpg",
+   "img/torky-3105-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6856",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%85%D8%AC%D8%B9%D9%91%D8%AF%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2051",
+  "name": "طقم تريكو كريمي بنقشة جنجربراد",
+  "category": "أرواب وأطقم",
+  "code": "2051",
+  "description": "سويت شيرت وبنطلون كريمي برسومات جنجربراد Cookie baking crew. قطن ريب.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٩ ج.م",
+  "photo": "img/torky-2051-1.jpg",
+  "photos": [
+   "img/torky-2051-1.jpg",
+   "img/torky-2051-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6846",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%AC%D9%86%D8%AC%D8%B1%D8%A8%D8%B1%D8%A7%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2033",
+  "name": "طقم بيجامة سويت شيرت بني Super girl",
+  "category": "أرواب وأطقم",
+  "code": "2033",
+  "description": "سويت شيرت مارون مكتوب Super girl + بنطلون أبيض بطبعات قلوب. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2033-1.jpg",
+  "photos": [
+   "img/torky-2033-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6844",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A8%D9%86%D9%8A%20Super%20girl.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2020",
+  "name": "طقم بيجامة رمادي Follow your heart",
+  "category": "أرواب وأطقم",
+  "code": "2020",
+  "description": "سويت شيرت رمادي فاتح مكتوب Follow your heart + بنطلون مخطط بقلوب. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2020-1.jpg",
+  "photos": [
+   "img/torky-2020-1.jpg",
+   "img/torky-2020-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6843",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20Follow%20your%20heart.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1092",
+  "name": "طقم بيجامة روز بورد أبيض",
+  "category": "أرواب وأطقم",
+  "code": "1092",
+  "description": "سويت شيرت روز مغبّر بورد أبيض + بنطلون بنقشة زهور. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٣ ج.م",
+  "photo": "img/torky-1092-1.jpg",
+  "photos": [
+   "img/torky-1092-1.jpg",
+   "img/torky-1092-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6841",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%B1%D9%88%D8%B2%20%D8%A8%D9%88%D8%B1%D8%AF%20%D8%A3%D8%A8%D9%8A%D8%B6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2053",
+  "name": "طقم بيجامة كريمي ٣ قطع بنقشة قلب",
+  "category": "أرواب وأطقم",
+  "code": "2053",
+  "description": "جاكت + توب + بنطلون كريمي بنقشة قلب، حواف روز. قطن مضلع.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨٢١ ج.م",
+  "photo": "img/torky-2053-1.jpg",
+  "photos": [
+   "img/torky-2053-1.jpg",
+   "img/torky-2053-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6840",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D9%82%D9%84%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2089",
+  "name": "طقم بيجامة أبيض ٣ قطع بفيونكات زرقاء",
+  "category": "أرواب وأطقم",
+  "code": "2089",
+  "description": "كارديجان + توب + بنطلون أبيض بنقشة فيونكات زرقاء. قطن مضلع.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٨٢١ ج.م",
+  "photo": "img/torky-2089-1.jpg",
+  "photos": [
+   "img/torky-2089-1.jpg",
+   "img/torky-2089-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6838",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%D8%A8%D9%81%D9%8A%D9%88%D9%86%D9%83%D8%A7%D8%AA%20%D8%B2%D8%B1%D9%82%D8%A7%D8%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-post6834",
+  "name": "سويت شيرت تريكو كريمي AWESOME",
+  "category": "أرواب وأطقم",
+  "code": "post6834",
+  "description": "سويت شيرت بهود كريمي بنقشة غرزة مكتوب AWESOME + بنطلون جوجر وردي؛ الكود مش مطبوع على الصورة. صوف تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-post6834-1.jpg",
+  "photos": [
+   "img/torky-post6834-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6834",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20AWESOME.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3075",
+  "name": "طقم تريكو مضلع بني موكا بهود",
+  "category": "أرواب وأطقم",
+  "code": "3075",
+  "description": "ريب تريكو بني/موكا، هود وأزرار، ربط خصر.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٤٢ ج.م",
+  "photo": "img/torky-3075-1.jpg",
+  "photos": [
+   "img/torky-3075-1.jpg",
+   "img/torky-3075-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6833",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%85%D8%B6%D9%84%D8%B9%20%D8%A8%D9%86%D9%8A%20%D9%85%D9%88%D9%83%D8%A7%20%D8%A8%D9%87%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2047",
+  "name": "طقم تريكو روز ٣ قطع be great",
+  "category": "أرواب وأطقم",
+  "code": "2047",
+  "description": "كارديجان تريكو بنقشة + توب مكتوب be great! + بنطلون روز/موف. صوف تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٠١٢ ج.م",
+  "photo": "img/torky-2047-1.jpg",
+  "photos": [
+   "img/torky-2047-1.jpg",
+   "img/torky-2047-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6824",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D8%B1%D9%88%D8%B2%20%D9%A3%20%D9%82%D8%B7%D8%B9%20be%20great.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2063",
+  "name": "طقم بيجامة أبيض Enjoy the power of flower",
+  "category": "أرواب وأطقم",
+  "code": "2063",
+  "description": "سويت شيرت أبيض بنقشة زهور + بنطلون موف بنقشة نجوم. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2063-1.jpg",
+  "photos": [
+   "img/torky-2063-1.jpg",
+   "img/torky-2063-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6821",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D8%A8%D9%8A%D8%B6%20Enjoy%20the%20power%20of%20flower.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2065",
+  "name": "روب قصير قطيفة نبيتي I LIKE THIS LIFE",
+  "category": "أرواب وأطقم",
+  "code": "2065",
+  "description": "روب/قميص نوم قصير نبيتي بأزرار وقلب مكتوب I LIKE THIS LIFE. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٠٧٣ ج.م",
+  "photo": "img/torky-2065-1.jpg",
+  "photos": [
+   "img/torky-2065-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6820",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D9%82%D8%B5%D9%8A%D8%B1%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20I%20LIKE%20THIS%20LIFE.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2087",
+  "name": "طقم بيجامة أوف وايت ٣ قطع بنقشة زهور",
+  "category": "أرواب وأطقم",
+  "code": "2087",
+  "description": "كارديجان + توب + بنطلون أوف وايت بنقشة زهور صغيرة. قطن مضلع.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-2087-1.jpg",
+  "photos": [
+   "img/torky-2087-1.jpg",
+   "img/torky-2087-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6819",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%B2%D9%87%D9%88%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2011",
+  "name": "طقم بيجامة أبيض بقلوب حمراء",
+  "category": "أرواب وأطقم",
+  "code": "2011",
+  "description": "قميص وبنطلون أبيض بقلوب حمراء + روب قصير مكتوب LOVE. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬١٤٦ ج.م",
+  "photo": "img/torky-2011-1.jpg",
+  "photos": [
+   "img/torky-2011-1.jpg",
+   "img/torky-2011-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6817",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D9%82%D9%84%D9%88%D8%A8%20%D8%AD%D9%85%D8%B1%D8%A7%D8%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2059",
+  "name": "طقم بيجامة أوف وايت WINTER",
+  "category": "أرواب وأطقم",
+  "code": "2059",
+  "description": "سويت شيرت أوف وايت مكتوب just a girl who loves WINTER + بنطلون بيج بنقشة. صوف تريكو.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2059-1.jpg",
+  "photos": [
+   "img/torky-2059-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6816",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20WINTER.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2030",
+  "name": "طقم سويت شيرت أوف وايت بخطوط ملونة My Gift Collection",
+  "category": "أرواب وأطقم",
+  "code": "2030",
+  "description": "سويت شيرت وبنطلون أوف وايت بخطوط أفقية ملونة ومكتوب My Gift Collection. قطيفة بوبَرَة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٣٥ ج.م",
+  "photo": "img/torky-2030-1.jpg",
+  "photos": [
+   "img/torky-2030-1.jpg",
+   "img/torky-2030-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6814",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D8%A8%D8%AE%D8%B7%D9%88%D8%B7%20%D9%85%D9%84%D9%88%D9%86%D8%A9%20My%20Gift%20Collection.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2050",
+  "name": "طقم سويت شيرت أوف وايت بتفاحة",
+  "category": "أرواب وأطقم",
+  "code": "2050",
+  "description": "سويت شيرت أوف وايت برسمة تفاحة ومكتوب I like healthy MORNING + بنطلون مطبوع. موهير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2050-1.jpg",
+  "photos": [
+   "img/torky-2050-1.jpg",
+   "img/torky-2050-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6813",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D8%A8%D8%AA%D9%81%D8%A7%D8%AD%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2070",
+  "name": "طقم بيجامة بيج بحواف ملونة",
+  "category": "أرواب وأطقم",
+  "code": "2070",
+  "description": "قميص وبنطلون بيج بحواف ملونة (rainbow) ومكتوب WOW. ميلتون.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٠٨ ج.م",
+  "photo": "img/torky-2070-1.jpg",
+  "photos": [
+   "img/torky-2070-1.jpg",
+   "img/torky-2070-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6808",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D9%85%D9%84%D9%88%D9%86%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2015",
+  "name": "طقم سويت شيرت بني Sparkle",
+  "category": "أرواب وأطقم",
+  "code": "2015",
+  "description": "سويت شيرت بني مكتوب Love a little Sparkle wherever you go + بنطلون مطبوع بني وأبيض. موهير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2015-1.jpg",
+  "photos": [
+   "img/torky-2015-1.jpg",
+   "img/torky-2015-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6807",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A8%D9%86%D9%8A%20Sparkle.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1105",
+  "name": "طقم بيجامة بني بنقشة خطوط",
+  "category": "أرواب وأطقم",
+  "code": "1105",
+  "description": "قميص وبنطلون بني بنقشة خطوط بيضاء وحواف كريمي. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-1105-1.jpg",
+  "photos": [
+   "img/torky-1105-1.jpg",
+   "img/torky-1105-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6806",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%AE%D8%B7%D9%88%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2003",
+  "name": "طقم بيجامة نبيتي مخمل مع بنطلون كاروهات",
+  "category": "أرواب وأطقم",
+  "code": "2003",
+  "description": "قميص مخمل نبيتي بحواف كاروهات وقلب مكتوب lovely day + بنطلون كاروهات كريمي. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2003-1.jpg",
+  "photos": [
+   "img/torky-2003-1.jpg",
+   "img/torky-2003-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6805",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D9%85%D8%AE%D9%85%D9%84%20%D9%85%D8%B9%20%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86%20%D9%83%D8%A7%D8%B1%D9%88%D9%87%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2001",
+  "name": "طقم بيجامة أبيض بحواف دانتيل موف",
+  "category": "أرواب وأطقم",
+  "code": "2001",
+  "description": "قميص أبيض بحواف دانتيل موف وبنطلون موف مطبوع. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٩ ج.م",
+  "photo": "img/torky-2001-1.jpg",
+  "photos": [
+   "img/torky-2001-1.jpg",
+   "img/torky-2001-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6804",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2042",
+  "name": "طقم سويت شيرت أوف وايت Flowers make me Happy",
+  "category": "أرواب وأطقم",
+  "code": "2042",
+  "description": "سويت شيرت أوف وايت مكتوب Flowers make me Happy + بنطلون بنقشة زهور. موهير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٣ ج.م",
+  "photo": "img/torky-2042-1.jpg",
+  "photos": [
+   "img/torky-2042-1.jpg",
+   "img/torky-2042-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6803",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20Flowers%20make%20me%20Happy.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2041",
+  "name": "طقم هودي أوف وايت be the LIGHT",
+  "category": "أرواب وأطقم",
+  "code": "2041",
+  "description": "هودي أوف وايت بخطوط مكتوب be the LIGHT + بنطلون أزرق. موهير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-2041-1.jpg",
+  "photos": [
+   "img/torky-2041-1.jpg",
+   "img/torky-2041-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6802",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%87%D9%88%D8%AF%D9%8A%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20be%20the%20LIGHT.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2021",
+  "name": "طقم سويت شيرت بيج have a great day",
+  "category": "أرواب وأطقم",
+  "code": "2021",
+  "description": "سويت شيرت بيج مكتوب have a great day + بنطلون ليوبارد. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2021-1.jpg",
+  "photos": [
+   "img/torky-2021-1.jpg",
+   "img/torky-2021-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6798",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A8%D9%8A%D8%AC%20have%20a%20great%20day.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1140",
+  "name": "طقم بيجامة بيج بحواف دانتيل",
+  "category": "أرواب وأطقم",
+  "code": "1140",
+  "description": "سويت شيرت بيج/روزي بحواف دانتيل + بنطلون بنقشة أوراق. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٩ ج.م",
+  "photo": "img/torky-1140-1.jpg",
+  "photos": [
+   "img/torky-1140-1.jpg",
+   "img/torky-1140-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6796",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3074",
+  "name": "طقم تريكو ريب لافندر بأزرار",
+  "category": "أرواب وأطقم",
+  "code": "3074",
+  "description": "كارديجان تريكو ريب لافندر بأزرار + بنطلون واسع.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٤٢ ج.م",
+  "photo": "img/torky-3074-1.jpg",
+  "photos": [
+   "img/torky-3074-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6793",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D8%B1%D9%8A%D8%A8%20%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1%20%D8%A8%D8%A3%D8%B2%D8%B1%D8%A7%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1055",
+  "name": "طقم بيجامة وردي بحواف دانتيل أبيض",
+  "category": "أرواب وأطقم",
+  "code": "1055",
+  "description": "قميص وبنطلون وردي داكن منقّط بنقشة نجوم بحواف دانتيل أبيض. قطن ريب.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-1055-1.jpg",
+  "photos": [
+   "img/torky-1055-1.jpg",
+   "img/torky-1055-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6789",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%88%D8%B1%D8%AF%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%A3%D8%A8%D9%8A%D8%B6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1062",
+  "name": "طقم سويت شيرت وردي Magic Party",
+  "category": "أرواب وأطقم",
+  "code": "1062",
+  "description": "سويت شيرت وردي فاتح مكتوب Magic Party + بنطلون بنقشة شتوية. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-1062-1.jpg",
+  "photos": [
+   "img/torky-1062-1.jpg",
+   "img/torky-1062-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6788",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%88%D8%B1%D8%AF%D9%8A%20Magic%20Party.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-1063",
+  "name": "طقم بيجامة Party or sleep",
+  "category": "أرواب وأطقم",
+  "code": "1063",
+  "description": "قميص أوف وايت مكتوب Party or sleep + بنطلون وأكمام بنقشة شتوية. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-1063-1.jpg",
+  "photos": [
+   "img/torky-1063-1.jpg",
+   "img/torky-1063-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6787",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20Party%20or%20sleep.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2017",
+  "name": "روب بيجامة كاروهات رمادي",
+  "category": "أرواب وأطقم",
+  "code": "2017",
+  "description": "روب بيجامة طويل كاروهات رمادي بزمام. كشمير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٠٧٣ ج.م",
+  "photo": "img/torky-2017-1.jpg",
+  "photos": [
+   "img/torky-2017-1.jpg",
+   "img/torky-2017-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6786",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%83%D8%A7%D8%B1%D9%88%D9%87%D8%A7%D8%AA%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2037",
+  "name": "طقم سويت شيرت رمادي CANDY CANE CUTIE",
+  "category": "أرواب وأطقم",
+  "code": "2037",
+  "description": "سويت شيرت رمادي مكتوب CANDY CANE CUTIE + بنطلون مخطط.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2037-1.jpg",
+  "photos": [
+   "img/torky-2037-1.jpg",
+   "img/torky-2037-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6785",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20CANDY%20CANE%20CUTIE.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2032",
+  "name": "طقم بيجامة لافندر holly jolly",
+  "category": "أرواب وأطقم",
+  "code": "2032",
+  "description": "سويت شيرت وبنطلون لافندر بنقشة شتوية مكتوب holly jolly. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٣٥ ج.م",
+  "photo": "img/torky-2032-1.jpg",
+  "photos": [
+   "img/torky-2032-1.jpg",
+   "img/torky-2032-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6784",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1%20holly%20jolly.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2009",
+  "name": "طقم بيجامة أوف وايت In my soft girl era",
+  "category": "أرواب وأطقم",
+  "code": "2009",
+  "description": "سويت شيرت وبنطلون أوف وايت بقلوب ملونة مكتوب In my soft girl era. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "price": "١٬٣٤٩ ج.م",
+  "photo": "img/torky-2009-1.jpg",
+  "photos": [
+   "img/torky-2009-1.jpg",
+   "img/torky-2009-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6783",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20In%20my%20soft%20girl%20era.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2007",
+  "name": "طقم سويت شيرت أزرق بشجرة كريسماس",
+  "category": "أرواب وأطقم",
+  "code": "2007",
+  "description": "سويت شيرت أزرق فاتح بشجرة كريسماس + بنطلون مطبوع. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٠٨ ج.م",
+  "photo": "img/torky-2007-1.jpg",
+  "photos": [
+   "img/torky-2007-1.jpg",
+   "img/torky-2007-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6782",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D8%B2%D8%B1%D9%82%20%D8%A8%D8%B4%D8%AC%D8%B1%D8%A9%20%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2038",
+  "name": "طقم سويت شيرت أوف وايت Everyday MOOD باندا",
+  "category": "أرواب وأطقم",
+  "code": "2038",
+  "description": "سويت شيرت أوف وايت مكتوب Everyday MOOD برسمة باندا + بنطلون باندا. قطيفة بوبرة داخلية.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٨١ ج.م",
+  "photo": "img/torky-2038-1.jpg",
+  "photos": [
+   "img/torky-2038-1.jpg",
+   "img/torky-2038-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6781",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20Everyday%20MOOD%20%D8%A8%D8%A7%D9%86%D8%AF%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2039",
+  "name": "طقم هاف زيب موف بنقشة هوندز توث",
+  "category": "أرواب وأطقم",
+  "code": "2039",
+  "description": "هودي هاف زيب روز/موف بنقشة هوندز توث مكتوب WKND + بنطلون مطابق. ميلتون.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦١٣ ج.م",
+  "photo": "img/torky-2039-1.jpg",
+  "photos": [
+   "img/torky-2039-1.jpg",
+   "img/torky-2039-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6780",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%87%D8%A7%D9%81%20%D8%B2%D9%8A%D8%A8%20%D9%85%D9%88%D9%81%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D9%87%D9%88%D9%86%D8%AF%D8%B2%20%D8%AA%D9%88%D8%AB.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2045",
+  "name": "طقم سويت شيرت وردي GOOD MOOD",
+  "category": "أرواب وأطقم",
+  "code": "2045",
+  "description": "سويت شيرت وردي مكتوب GOOD MOOD + بنطلون أبيض بقلوب وردية. جاكار.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2045-1.jpg",
+  "photos": [
+   "img/torky-2045-1.jpg",
+   "img/torky-2045-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6778",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%88%D8%B1%D8%AF%D9%8A%20GOOD%20MOOD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2046",
+  "name": "طقم سويت شيرت وردي love more",
+  "category": "أرواب وأطقم",
+  "code": "2046",
+  "description": "سويت شيرت وردي بقلوب مكتوب love more + بنطلون بقلوب وردية. جاكار.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2046-1.jpg",
+  "photos": [
+   "img/torky-2046-1.jpg",
+   "img/torky-2046-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6777",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B3%D9%88%D9%8A%D8%AA%20%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%88%D8%B1%D8%AF%D9%8A%20love%20more.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-2016",
+  "name": "طقم بيجامة بيج بكاروهات روز",
+  "category": "أرواب وأطقم",
+  "code": "2016",
+  "description": "قميص بيج بحواف كحلي وقلب مكتوب lovely day + بنطلون كاروهات روز/تركواز. كشمير.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/torky-2016-1.jpg",
+  "photos": [
+   "img/torky-2016-1.jpg",
+   "img/torky-2016-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6776",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D8%A8%D9%83%D8%A7%D8%B1%D9%88%D9%87%D8%A7%D8%AA%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3028",
+  "name": "طقم تريكو رمادي مخطط كارديجان",
+  "category": "أرواب وأطقم",
+  "code": "3028",
+  "description": "كارديجان تريكو رمادي مخطط بالوردي بأزرار + بنطلون واسع رمادي.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٧٤٢ ج.م",
+  "photo": "img/torky-3028-1.jpg",
+  "photos": [
+   "img/torky-3028-1.jpg",
+   "img/torky-3028-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6774",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%AE%D8%B7%D8%B7%20%D9%83%D8%A7%D8%B1%D8%AF%D9%8A%D8%AC%D8%A7%D9%86.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "torky-3021",
@@ -898,6 +3616,10 @@ const catalog = [
   ],
   "price": "١٬٤٨٠ ج.م",
   "photo": "img/torky-3021-1.jpg",
+  "photos": [
+   "img/torky-3021-1.jpg",
+   "img/torky-3021-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6864",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%90%D8%AA%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B2%D8%A8%D8%AF%D8%A9%20%D8%A8%D9%88%D8%B1%D8%AC%D9%86%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -915,6 +3637,9 @@ const catalog = [
   ],
   "price": "٢٬٠١٠ ج.م",
   "photo": "img/torky-3078-1.jpg",
+  "photos": [
+   "img/torky-3078-1.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6862",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%D9%85%D9%88%D9%83%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -932,6 +3657,10 @@ const catalog = [
   ],
   "price": "١٬٤٨٠ ج.م",
   "photo": "img/torky-3104-1.jpg",
+  "photos": [
+   "img/torky-3104-1.jpg",
+   "img/torky-3104-2.jpg"
+  ],
   "source": "https://t.me/torkygomla2/6855",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D9%90%D8%AA%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%85%D8%AC%D8%B9%D9%91%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -949,6 +3678,7 @@ const catalog = [
   ],
   "price": "٢٬٢٥٠ ج.م",
   "photo": "p36",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/f86dbb06-5f9e-4761-97aa-6e5e57bca773",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -966,6 +3696,7 @@ const catalog = [
   ],
   "price": "١٬٦٥٠ ج.م",
   "photo": "p38",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/e3b6b655-737d-4e58-923b-95bebe504463",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%C2%B7%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%A2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -983,6 +3714,7 @@ const catalog = [
   ],
   "price": "٢٬٢٥٠ ج.م",
   "photo": "p40",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/3d53617d-630d-41a5-8e6d-bf40ddd46623",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AC%D9%86%D8%B2%D8%A7%D8%B1%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1000,6 +3732,7 @@ const catalog = [
   ],
   "price": "١٬٦٩٠ ج.م",
   "photo": "p42",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/167800be-d000-4365-82ca-d8fa8aecbfba",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A2%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1017,6 +3750,7 @@ const catalog = [
   ],
   "price": "١٬٧٠٠ ج.م",
   "photo": "p46",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/5d04823e-644b-4085-95df-55b92731df96",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1034,6 +3768,7 @@ const catalog = [
   ],
   "price": "١٬٥٠٠ ج.م",
   "photo": "p50",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/6da3b19f-c52f-49cb-818f-e37867df6545",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1052,7 +3787,335 @@ const catalog = [
   ],
   "price": "١٬٧٠٠ ج.م",
   "photo": "p52",
+  "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/ec21ca97-6825-4526-be27-6242ae5c2277",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-551",
+  "name": "بديل سجاد ٥٥١ — نقشة شرقية كحلي وبيج",
+  "category": "بديل سجاد",
+  "code": "551",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-551-1.jpg",
+  "photos": [
+   "img/rug-551-1.jpg",
+   "img/rug-551-2.jpg",
+   "img/rug-551-3.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/551",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A5%D9%A1%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A%20%D9%88%D8%A8%D9%8A%D8%AC.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-563",
+  "name": "بديل سجاد ٥٦٣ — نقشة نباتية كريمي ووردي",
+  "category": "بديل سجاد",
+  "code": "563",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-563-1.jpg",
+  "photos": [
+   "img/rug-563-1.jpg",
+   "img/rug-563-2.jpg",
+   "img/rug-563-3.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/563",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A6%D9%A3%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%88%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-564",
+  "name": "بديل سجاد ٥٦٤ — نقشة إكليل ورد على أرضية كحلي غامق",
+  "category": "بديل سجاد",
+  "code": "564",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-564-1.jpg",
+  "photos": [
+   "img/rug-564-1.jpg",
+   "img/rug-564-2.jpg",
+   "img/rug-564-3.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/564",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A6%D9%A4%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D8%A5%D9%83%D9%84%D9%8A%D9%84%20%D9%88%D8%B1%D8%AF%20%D8%B9%D9%84%D9%89%20%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-570",
+  "name": "بديل سجاد ٥٧٠ — نقشة ورود كريمي بإطار أحمر",
+  "category": "بديل سجاد",
+  "code": "570",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-570-1.jpg",
+  "photos": [
+   "img/rug-570-1.jpg",
+   "img/rug-570-2.jpg",
+   "img/rug-570-3.jpg",
+   "img/rug-570-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/570",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A0%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%88%D8%B1%D9%88%D8%AF%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D8%A8%D8%A5%D8%B7%D8%A7%D8%B1%20%D8%A3%D8%AD%D9%85%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-572",
+  "name": "بديل سجاد ٥٧٢ — نقشة زهور صغيرة على أرضية كحلي",
+  "category": "بديل سجاد",
+  "code": "572",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-572-1.jpg",
+  "photos": [
+   "img/rug-572-1.jpg",
+   "img/rug-572-2.jpg",
+   "img/rug-572-3.jpg",
+   "img/rug-572-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/572",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A2%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D8%B2%D9%87%D9%88%D8%B1%20%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-575",
+  "name": "بديل سجاد ٥٧٥ — نقشة نباتية بيج وطيني",
+  "category": "بديل سجاد",
+  "code": "575",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-575-1.jpg",
+  "photos": [
+   "img/rug-575-1.jpg",
+   "img/rug-575-2.jpg",
+   "img/rug-575-3.jpg",
+   "img/rug-575-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/575",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A5%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A%D8%A9%20%D8%A8%D9%8A%D8%AC%20%D9%88%D8%B7%D9%8A%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-576",
+  "name": "بديل سجاد ٥٧٦ — نقشة ورق قيقب رمادي",
+  "category": "بديل سجاد",
+  "code": "576",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-576-1.jpg",
+  "photos": [
+   "img/rug-576-1.jpg",
+   "img/rug-576-2.jpg",
+   "img/rug-576-3.jpg",
+   "img/rug-576-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/576",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A6%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%88%D8%B1%D9%82%20%D9%82%D9%8A%D9%82%D8%A8%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-577",
+  "name": "بديل سجاد ٥٧٧ — نقشة كلاسيك كريمي ورمادي",
+  "category": "بديل سجاد",
+  "code": "577",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-577-1.jpg",
+  "photos": [
+   "img/rug-577-1.jpg",
+   "img/rug-577-2.jpg",
+   "img/rug-577-3.jpg",
+   "img/rug-577-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/577",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A7%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%88%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-578",
+  "name": "بديل سجاد ٥٧٨ — نقشة نباتية رمادي وطيني",
+  "category": "بديل سجاد",
+  "code": "578",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-578-1.jpg",
+  "photos": [
+   "img/rug-578-1.jpg",
+   "img/rug-578-2.jpg",
+   "img/rug-578-3.jpg",
+   "img/rug-578-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/578",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A5%D9%A7%D9%A8%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A%D8%A9%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D9%88%D8%B7%D9%8A%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-863",
+  "name": "بديل سجاد ٨٦٣ — نقشة كلاسيك أحمر وأزرق",
+  "category": "بديل سجاد",
+  "code": "863",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-863-1.jpg",
+  "photos": [
+   "img/rug-863-1.jpg",
+   "img/rug-863-2.jpg",
+   "img/rug-863-3.jpg",
+   "img/rug-863-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/863",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A6%D9%A3%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%D8%A3%D8%AD%D9%85%D8%B1%20%D9%88%D8%A3%D8%B2%D8%B1%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-865",
+  "name": "بديل سجاد ٨٦٥ — نقشة زهور كحلي وبرتقالي",
+  "category": "بديل سجاد",
+  "code": "865",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-865-1.jpg",
+  "photos": [
+   "img/rug-865-1.jpg",
+   "img/rug-865-2.jpg",
+   "img/rug-865-3.jpg",
+   "img/rug-865-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/865",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A6%D9%A5%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D8%B2%D9%87%D9%88%D8%B1%20%D9%83%D8%AD%D9%84%D9%8A%20%D9%88%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-866",
+  "name": "بديل سجاد ٨٦٦ — نقشة كلاسيك كحلي وإطار كريمي",
+  "category": "بديل سجاد",
+  "code": "866",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-866-1.jpg",
+  "photos": [
+   "img/rug-866-1.jpg",
+   "img/rug-866-2.jpg",
+   "img/rug-866-3.jpg",
+   "img/rug-866-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/866",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A6%D9%A6%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%D9%83%D8%AD%D9%84%D9%8A%20%D9%88%D8%A5%D8%B7%D8%A7%D8%B1%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-867",
+  "name": "بديل سجاد ٨٦٧ — نقشة نباتية كحلي وإطار سماوي",
+  "category": "بديل سجاد",
+  "code": "867",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-867-1.jpg",
+  "photos": [
+   "img/rug-867-1.jpg",
+   "img/rug-867-2.jpg",
+   "img/rug-867-3.jpg",
+   "img/rug-867-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/867",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A6%D9%A7%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A%20%D9%88%D8%A5%D8%B7%D8%A7%D8%B1%20%D8%B3%D9%85%D8%A7%D9%88%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-882",
+  "name": "بديل سجاد ٨٨٢ — نقشة هندسية أحمر وكحلي",
+  "category": "بديل سجاد",
+  "code": "882",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-882-1.jpg",
+  "photos": [
+   "img/rug-882-1.jpg",
+   "img/rug-882-2.jpg",
+   "img/rug-882-3.jpg",
+   "img/rug-882-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/882",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A8%D9%A2%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9%20%D8%A3%D8%AD%D9%85%D8%B1%20%D9%88%D9%83%D8%AD%D9%84%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "rug-890",
+  "name": "بديل سجاد ٨٩٠ — نقشة نباتية بطيور على أرضية سودا",
+  "category": "بديل سجاد",
+  "code": "890",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/rug-890-1.jpg",
+  "photos": [
+   "img/rug-890-1.jpg",
+   "img/rug-890-2.jpg",
+   "img/rug-890-3.jpg",
+   "img/rug-890-4.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/890",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%A8%D9%A9%D9%A0%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A%D8%A9%20%D8%A8%D8%B7%D9%8A%D9%88%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9%20%D8%B3%D9%88%D8%AF%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "kitchen-976",
+  "name": "سجاد مطبخ ٩٧٦ — Love is the secret ingredient",
+  "category": "سجاد مطبخ",
+  "code": "976",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/kitchen-976-1.jpg",
+  "photos": [
+   "img/kitchen-976-1.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/976",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%A9%D9%A7%D9%A6%20%E2%80%94%20Love%20is%20the%20secret%20ingredient.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "kitchen-986",
+  "name": "سجاد مطبخ ٩٨٦ — ممنوع لمس الحلة",
+  "category": "سجاد مطبخ",
+  "code": "986",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/kitchen-986-1.jpg",
+  "photos": [
+   "img/kitchen-986-1.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/986",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%A9%D9%A8%D9%A6%20%E2%80%94%20%D9%85%D9%85%D9%86%D9%88%D8%B9%20%D9%84%D9%85%D8%B3%20%D8%A7%D9%84%D8%AD%D9%84%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "kitchen-987",
+  "name": "سجاد مطبخ ٩٨٧ — المطبخ نضافة سعادة",
+  "category": "سجاد مطبخ",
+  "code": "987",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/kitchen-987-1.jpg",
+  "photos": [
+   "img/kitchen-987-1.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/987",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%A9%D9%A8%D9%A7%20%E2%80%94%20%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE%20%D9%86%D8%B6%D8%A7%D9%81%D8%A9%20%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "kitchen-989",
+  "name": "سجاد مطبخ ٩٨٩ — اللي يدخل المطبخ يساعد",
+  "category": "سجاد مطبخ",
+  "code": "989",
+  "description": "نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول.",
+  "sizes": [],
+  "price": "",
+  "photo": "img/kitchen-989-1.jpg",
+  "photos": [
+   "img/kitchen-989-1.jpg"
+  ],
+  "source": "https://paristextile-official.com/products/989",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%A9%D9%A8%D9%A9%20%E2%80%94%20%D8%A7%D9%84%D9%84%D9%8A%20%D9%8A%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE%20%D9%8A%D8%B3%D8%A7%D8%B9%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  }
 ];

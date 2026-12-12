@@ -22,6 +22,15 @@ const ordered = products
   .sort((a, b) => rank(a.p.section) - rank(b.p.section) || a.i - b.i)
   .map(x => x.p);
 
+const minOf = p => {
+  const mats = (p.materials || []).filter(m => m && m.name && (m.sizes || []).length);
+  let best = null;
+  mats.forEach(m => m.sizes.forEach(x => { if (!Array.isArray(x)) return; const v = +x[1]; if (v && (best === null || v < best)) best = v; }));
+  return best;
+};
+const isRug = p => (p.materials || []).some(m => m && m.name && (m.sizes || []).length);
+const priceText = p => isRug(p) ? '' : (typeof p.price === 'number' ? fmt(p.price) : (minOf(p) != null ? 'من ' + fmt(minOf(p)) : 'السعر على واتساب'));
+
 const catalog = ordered.map(p => ({
   slug: p.slug,
   name: p.name || '',
@@ -29,8 +38,9 @@ const catalog = ordered.map(p => ({
   code: p.code || '',
   description: p.description || '',
   sizes: p.sizes || [],
-  price: typeof p.price === 'number' ? fmt(p.price) : 'السعر على واتساب',
+  price: priceText(p),
   photo: p.photo || '',
+  photos: p.photos || [],
   source: p.source || '',
   whatsapp: p.whatsapp || ''
 }));
@@ -45,7 +55,14 @@ for (const p of ordered) {
 
 const write = (file, body) => writeFileSync(new URL('../' + file, import.meta.url), body);
 write('catalog.js', 'const catalog = ' + JSON.stringify(catalog, null, 1) + ';\n');
-write('prices.js', 'window.PRICES=' + JSON.stringify(prices) + ';\n');
+const matrix = {};
+for (const p of ordered) {
+  const mats = (p.materials || []).filter(m => m && m.name && (m.sizes || []).length);
+  if (mats.length) matrix[p.slug] = { fringe: p.fringe || [], mats: mats.map(m => ({ name: m.name, note: m.note || '', sizes: m.sizes })) };
+}
+const fromPrice = {};
+for (const p of ordered) { const mn = minOf(p); if (mn != null) fromPrice[p.slug] = mn; }
+write('prices.js', 'window.PRICES=' + JSON.stringify(prices) + ';\nwindow.MATRIX=' + JSON.stringify(matrix) + ';\nwindow.FROM=' + JSON.stringify(fromPrice) + ';\n');
 write('variants.js', 'window.VARIANTS=' + JSON.stringify(variants) + ';\n');
 write('site.js', 'window.SITE=' + JSON.stringify(doc.site || {}) + ';\nwindow.SECTIONS=' + JSON.stringify(sections) + ';\nwindow.SECTION_GROUPS=' + JSON.stringify(doc.sectionGroups || []) + ';\n');
 console.log(`catalog: ${catalog.length} products, ${sections.length} sections, ${Object.keys(variants).length} with colours`);

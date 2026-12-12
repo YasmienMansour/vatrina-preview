@@ -382,3 +382,30 @@ body:has(.drawer.open) .cartbar{display:none}
   .cartbar{inset-inline-start:auto;inset-inline-end:1.5rem;bottom:1.5rem;width:auto;background:none;border:0;padding:0}
   .cartbar-btn{width:auto;padding-inline:1.4rem}
 }
+
+/* ---- product gallery: several photos per product ---- */
+.detail-image.has-gallery{flex-direction:column;gap:.7rem;padding:.7rem}
+.detail-image.has-gallery img{max-height:46vh}
+.pdp-thumbs{display:flex;gap:.5rem;max-width:100%;overflow-x:auto;padding-bottom:.2rem;justify-content:flex-start;scroll-snap-type:x mandatory}
+.pdp-thumb{flex:0 0 auto;width:62px;height:78px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:#f3ece2;cursor:pointer;scroll-snap-align:start}
+.pdp-thumb img{width:100%;height:100%;object-fit:cover;display:block;max-height:none}
+.pdp-thumb.is-on{border-color:#5b2437}
+.pdp-thumb:focus-visible{outline:2px solid #5b2437;outline-offset:2px}
+
+/* ---- rug matrix: material + size pickers ---- */
+.mx{margin:1.1rem 0 .35rem;display:flex;flex-direction:column;gap:.65rem}
+.mx-row{display:flex;gap:.6rem;align-items:flex-start}
+.mx-lab{flex:0 0 auto;min-width:3.4rem;padding-top:.42rem;font-size:.82rem;color:#6b5b4f}
+.mx-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.mx-chip{font:inherit;font-size:.85rem;line-height:1.2;padding:.42rem .8rem;border:1px solid #d9cbbd;border-radius:999px;background:#fff;color:#3b2b21;cursor:pointer}
+.mx-chip.is-on{background:#5b2437;border-color:#5b2437;color:#fff}
+.mx-chip:focus-visible{outline:2px solid #5b2437;outline-offset:2px}
+.mx-size{font-variant-numeric:tabular-nums}
+.mx-note{margin:0;font-size:.8rem;color:#7a6a5e}
+.mx-chips{flex:1 1 auto;min-width:0}
+.mx-note{padding-inline-start:4rem}
+
+/* ---- per-section link ---- */
+.group-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.gmore{margin-inline-start:auto;font-size:.82rem;color:#5b2437;text-decoration:none;border-bottom:1px solid rgba(91,36,55,.35);padding-bottom:1px;white-space:nowrap}
+.gmore:hover{color:#3b2b21;border-bottom-color:#3b2b21}

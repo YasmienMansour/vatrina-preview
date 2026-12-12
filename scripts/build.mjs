@@ -1,6 +1,7 @@
 // Regenerates the files the live site reads, from products.json.
 // Source of truth: products.json. Outputs: catalog.js, prices.js, variants.js, site.js
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const doc = JSON.parse(readFileSync(new URL('../products.json', import.meta.url), 'utf8'));
 const AR = '٠١٢٣٤٥٦٧٨٩';
@@ -69,7 +70,12 @@ console.log(`catalog: ${catalog.length} products, ${sections.length} sections, $
 
 // ---------------- product pages + sitemap ----------------
 const SITE_URL = 'https://vatrinastyle.github.io/vatrina-preview/';
-const shell = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const rawShell = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+// cache-busting: stamp every local js/css with a version derived from the content
+const VER = createHash('sha1').update(rawShell).update(JSON.stringify(doc.products)).digest('hex').slice(0, 8);
+const stamp = h => h.replace(/(src|href)="(?!https?:)([^"?]+\.(?:js|css))(\?v=[^"]*)?"/g, (m, a, b) => a + '="' + b + '?v=' + VER + '"');
+const shell = stamp(rawShell);
+if (shell !== rawShell) writeFileSync(new URL('../index.html', import.meta.url), shell);
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 mkdirSync(new URL('../p/', import.meta.url), { recursive: true });
 for (const p of ordered) {

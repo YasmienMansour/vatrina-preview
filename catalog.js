@@ -1655,6 +1655,90 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9%20%D8%B1%D9%88%D8%B2%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "torky-3052",
+  "name": "إسدال قطيفة بنفسجي موف بدانتيل",
+  "category": "إسدالات",
+  "code": "3052",
+  "description": "قطيفة موف/بنفسجي ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3052-1.jpg",
+  "photos": [
+   "img/torky-3052-1.jpg",
+   "img/torky-3052-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6828",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D9%85%D9%88%D9%81%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3098",
+  "name": "إسدال قطيفة بني شوكولاتة بدانتيل",
+  "category": "إسدالات",
+  "code": "3098",
+  "description": "قطيفة بني ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3098-1.jpg",
+  "photos": [
+   "img/torky-3098-1.jpg",
+   "img/torky-3098-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6827",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3097",
+  "name": "إسدال قطيفة نبيتي بدانتيل وردي",
+  "category": "إسدالات",
+  "code": "3097",
+  "description": "قطيفة نبيتي/بورجندي بدانتيل وردي على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3097-1.jpg",
+  "photos": [
+   "img/torky-3097-1.jpg",
+   "img/torky-3097-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6826",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3096",
+  "name": "إسدال قطيفة أسود بدانتيل",
+  "category": "إسدالات",
+  "code": "3096",
+  "description": "قطيفة سوداء بدانتيل أسود على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١١ ج.م",
+  "photo": "img/torky-3096-1.jpg",
+  "photos": [
+   "img/torky-3096-1.jpg",
+   "img/torky-3096-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6825",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "torky-3092",
   "name": "فستان قطيفة نبيتي بحواف دانتيل",
   "category": "إسدالات",
@@ -1675,6 +1759,50 @@ const catalog = [
   ],
   "source": "https://t.me/torkygomla2/6812",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3093",
+  "name": "إسدال قطيفة بني بحواف دانتيل",
+  "category": "إسدالات",
+  "code": "3093",
+  "description": "فستان/روب قطيفة طويل بني بحواف دانتيل بيج على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3093-1.jpg",
+  "photos": [
+   "img/torky-3093-1.jpg",
+   "img/torky-3093-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6811",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "torky-3051",
+  "name": "إسدال قطيفة نبيتي بحواف دانتيل رمادي",
+  "category": "إسدالات",
+  "code": "3051",
+  "description": "فستان/روب قطيفة طويل نبيتي بحواف دانتيل رمادي على الصدر والأكمام. قطيفة زبدة.",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٧٨ ج.م",
+  "photo": "img/torky-3051-1.jpg",
+  "photos": [
+   "img/torky-3051-1.jpg",
+   "img/torky-3051-2.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6810",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "torky-3091",
@@ -2104,134 +2232,6 @@ const catalog = [
   "photos": [],
   "source": "https://vatrina-style-stories.lovable.app/product/aa1ad54d-53fb-46e5-9e16-515ce759bcaf",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3052",
-  "name": "عباية قطيفة بنفسجي موف بدانتيل",
-  "category": "عبايات",
-  "code": "3052",
-  "description": "قطيفة موف/بنفسجي ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤١١ ج.م",
-  "photo": "img/torky-3052-1.jpg",
-  "photos": [
-   "img/torky-3052-1.jpg",
-   "img/torky-3052-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6828",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D9%85%D9%88%D9%81%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3098",
-  "name": "عباية قطيفة بني شوكولاتة بدانتيل",
-  "category": "عبايات",
-  "code": "3098",
-  "description": "قطيفة بني ببرطمان دانتيل وأكمام دانتيل. قطيفة زبدة.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤١١ ج.م",
-  "photo": "img/torky-3098-1.jpg",
-  "photos": [
-   "img/torky-3098-1.jpg",
-   "img/torky-3098-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6827",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3097",
-  "name": "عباية قطيفة نبيتي بدانتيل وردي",
-  "category": "عبايات",
-  "code": "3097",
-  "description": "قطيفة نبيتي/بورجندي بدانتيل وردي على الصدر والأكمام. قطيفة زبدة.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤١١ ج.م",
-  "photo": "img/torky-3097-1.jpg",
-  "photos": [
-   "img/torky-3097-1.jpg",
-   "img/torky-3097-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6826",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3096",
-  "name": "عباية قطيفة أسود بدانتيل",
-  "category": "عبايات",
-  "code": "3096",
-  "description": "قطيفة سوداء بدانتيل أسود على الصدر والأكمام. قطيفة زبدة.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤١١ ج.م",
-  "photo": "img/torky-3096-1.jpg",
-  "photos": [
-   "img/torky-3096-1.jpg",
-   "img/torky-3096-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6825",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%85%D9%8A%D8%B5%20%D9%86%D9%88%D9%85%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A8%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3093",
-  "name": "عباية قطيفة بني بحواف دانتيل",
-  "category": "عبايات",
-  "code": "3093",
-  "description": "فستان/روب قطيفة طويل بني بحواف دانتيل بيج على الصدر والأكمام. قطيفة زبدة.",
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤٧٨ ج.م",
-  "photo": "img/torky-3093-1.jpg",
-  "photos": [
-   "img/torky-3093-1.jpg",
-   "img/torky-3093-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6811",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "torky-3051",
-  "name": "عباية قطيفة نبيتي بحواف دانتيل رمادي",
-  "category": "عبايات",
-  "code": "3051",
-  "description": "فستان/روب قطيفة طويل نبيتي بحواف دانتيل رمادي على الصدر والأكمام. قطيفة زبدة.",
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤٧٨ ج.م",
-  "photo": "img/torky-3051-1.jpg",
-  "photos": [
-   "img/torky-3051-1.jpg",
-   "img/torky-3051-2.jpg"
-  ],
-  "source": "https://t.me/torkygomla2/6810",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%AF%D8%A7%D9%86%D8%AA%D9%8A%D9%84%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "7ca27dd4",

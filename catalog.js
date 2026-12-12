@@ -1075,8 +1075,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٠٠ ج.م",
-  "photo": "p20",
-  "photos": [],
+  "photo": "img/543966b7-1.jpg",
+  "photos": [
+   "img/543966b7-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/543966b7-2b1c-4dd9-a3d9-0c4ec735bd7d",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%81%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1093,8 +1095,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٣٠ ج.م",
-  "photo": "p21",
-  "photos": [],
+  "photo": "img/bd09a6ab-1.jpg",
+  "photos": [
+   "img/bd09a6ab-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/bd09a6ab-7fdd-42d8-8179-7efc5a82c036",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1111,8 +1115,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٢٠ ج.م",
-  "photo": "p22",
-  "photos": [],
+  "photo": "img/9fd62bf8-1.jpg",
+  "photos": [
+   "img/9fd62bf8-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/9fd62bf8-6123-4992-ae28-4cf0bbe71404",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%A8%D9%8A%D8%AC%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1129,8 +1135,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٦٠ ج.م",
-  "photo": "p23",
-  "photos": [],
+  "photo": "img/4dc5804c-1.jpg",
+  "photos": [
+   "img/4dc5804c-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/4dc5804c-a22f-4ce8-92d6-c4082997807c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1147,8 +1155,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٢٠ ج.م",
-  "photo": "p24",
-  "photos": [],
+  "photo": "img/3876fcfe-1.jpg",
+  "photos": [
+   "img/3876fcfe-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/3876fcfe-a071-408e-b35a-77a6acc3ee57",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%8A%D8%A7%D9%85%D8%A7%20%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%89%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1165,8 +1175,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٦٤٥ ج.م",
-  "photo": "p25",
-  "photos": [],
+  "photo": "img/236f6943-1.jpg",
+  "photos": [
+   "img/236f6943-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/236f6943-db80-4810-9d84-450041a602ff",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1183,8 +1195,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٦٩٠ ج.م",
-  "photo": "p26",
-  "photos": [],
+  "photo": "img/780b5ec0-1.jpg",
+  "photos": [
+   "img/780b5ec0-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/780b5ec0-cbf8-4bfd-b29f-a186bb15c41b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1201,8 +1215,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٦٩٠ ج.م",
-  "photo": "p27",
-  "photos": [],
+  "photo": "img/ad77358b-1.jpg",
+  "photos": [
+   "img/ad77358b-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/ad77358b-8fb6-417a-8527-ad9008e755e6",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1219,8 +1235,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٤٩٥ ج.م",
-  "photo": "p28",
-  "photos": [],
+  "photo": "img/b1437ba0-1.jpg",
+  "photos": [
+   "img/b1437ba0-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/b1437ba0-d82b-4357-944f-83d0985bb5de",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1234,8 +1252,10 @@ const catalog = [
    "بيتأكد على واتساب"
   ],
   "price": "١٬٤٠٠ ج.م",
-  "photo": "p29",
-  "photos": [],
+  "photo": "img/ed957f54-1.jpg",
+  "photos": [
+   "img/ed957f54-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/ed957f54-4827-4f3e-a300-c360b05eaa69",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1252,8 +1272,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٢٥٠ ج.م",
-  "photo": "p31",
-  "photos": [],
+  "photo": "img/turkish-velvet-1.jpg",
+  "photos": [
+   "img/turkish-velvet-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/912b63c9-026d-4afd-8400-09c68b34c7b2",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1270,8 +1292,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٨٠٠ ج.م",
-  "photo": "p32",
-  "photos": [],
+  "photo": "img/bd43afc6-1.jpg",
+  "photos": [
+   "img/bd43afc6-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/bd43afc6-647c-419a-8f30-c07660563ce3",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1288,8 +1312,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٤٥٠ ج.م",
-  "photo": "p33",
-  "photos": [],
+  "photo": "img/ad6b284b-1.jpg",
+  "photos": [
+   "img/ad6b284b-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/ad6b284b-4894-460b-b739-94a870fca21c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1306,8 +1332,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٧٥٠ ج.م",
-  "photo": "p34",
-  "photos": [],
+  "photo": "img/a675c1d9-1.jpg",
+  "photos": [
+   "img/a675c1d9-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/a675c1d9-c041-41b0-843d-bcff3ab249e2",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%86%20%D9%85%D8%B6%D9%84%D8%B9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%C2%B7%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%A2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1324,8 +1352,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٣٢٠ ج.م",
-  "photo": "p35",
-  "photos": [],
+  "photo": "img/007b4c1a-1.jpg",
+  "photos": [
+   "img/007b4c1a-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/007b4c1a-23c7-40b9-8c95-4b4c1b4529f4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%AA%D8%B1%D9%83%D9%8A%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D8%A8%D9%88%D8%A8%D9%8E%D8%B1%D9%8E%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D8%A8%D9%8A%D8%AC%20%D9%85%D9%88%D8%B1%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1342,8 +1372,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٨٥٠ ج.م",
-  "photo": "p37",
-  "photos": [],
+  "photo": "img/d51a46f7-1.jpg",
+  "photos": [
+   "img/d51a46f7-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/d51a46f7-af5b-4b56-95cb-2aef5e003144",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1360,8 +1392,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٣٥٠ ج.م",
-  "photo": "p39",
-  "photos": [],
+  "photo": "img/afima-pajama-1.jpg",
+  "photos": [
+   "img/afima-pajama-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/6c05cbe8-0653-43c0-8ca9-0ab45266cff9",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%85%D8%BA%D8%A8%D9%91%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1378,8 +1412,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٨٥٠ ج.م",
-  "photo": "p41",
-  "photos": [],
+  "photo": "img/e3d59cac-1.jpg",
+  "photos": [
+   "img/e3d59cac-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/e3d59cac-549e-46da-a493-d4bfef0a6db4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1396,8 +1432,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٣٠٠ ج.م",
-  "photo": "p43",
-  "photos": [],
+  "photo": "img/5751efa0-1.jpg",
+  "photos": [
+   "img/5751efa0-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/5751efa0-334f-4529-990d-6557838ae2f8",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AC%D9%86%D8%B2%D8%A7%D8%B1%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1414,8 +1452,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٢٬٢٠٠ ج.م",
-  "photo": "p44",
-  "photos": [],
+  "photo": "img/08c3c59b-1.jpg",
+  "photos": [
+   "img/08c3c59b-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/08c3c59b-458e-48e8-a4f7-a0c9dd5cce58",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A8%D9%86%D9%8A%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1432,8 +1472,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٢٬٢٠٠ ج.م",
-  "photo": "p45",
-  "photos": [],
+  "photo": "img/6c6e8c5a-1.jpg",
+  "photos": [
+   "img/6c6e8c5a-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/6c6e8c5a-58a2-4f22-9329-1116f7174019",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1450,8 +1492,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٠٠ ج.م",
-  "photo": "p47",
-  "photos": [],
+  "photo": "img/bcff9b73-1.jpg",
+  "photos": [
+   "img/bcff9b73-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/bcff9b73-1a07-45cd-8d9b-c5b490191d88",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1468,8 +1512,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٢٠٠ ج.م",
-  "photo": "p49",
-  "photos": [],
+  "photo": "img/56e622b1-1.jpg",
+  "photos": [
+   "img/56e622b1-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/56e622b1-e62c-442e-ba43-2496f8e1ccb9",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1899,8 +1945,10 @@ const catalog = [
    "مقاس موحّد"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p1",
-  "photos": [],
+  "photo": "img/satin-isdal-1.jpg",
+  "photos": [
+   "img/satin-isdal-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/6ac98a47-6587-4e62-81ce-b43f47a6c724",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B3%D9%83%D8%A7%D9%8A%20%D8%A8%D9%84%D9%88%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1914,8 +1962,10 @@ const catalog = [
    "مقاس موحّد"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p2",
-  "photos": [],
+  "photo": "img/98facf97-1.jpg",
+  "photos": [
+   "img/98facf97-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/98facf97-3996-479f-a016-a7786368f62e",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A8%D9%84%D9%88%20%D8%AC%D9%8A%D9%86%D8%B2%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1929,8 +1979,10 @@ const catalog = [
    "مقاس موحّد"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p3",
-  "photos": [],
+  "photo": "img/f02343fb-1.jpg",
+  "photos": [
+   "img/f02343fb-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/f02343fb-5b06-4402-9fbd-339a6566194f",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%AC%D8%B1%D9%8A%D8%AC%20%D9%85%D9%8A%D9%83%D8%B3%20%D9%88%D9%85%D9%88%D9%81%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D8%B2%D9%87%D9%88%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1944,8 +1996,10 @@ const catalog = [
    "مقاس موحّد"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p4",
-  "photos": [],
+  "photo": "img/4d6a4319-1.jpg",
+  "photos": [
+   "img/4d6a4319-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/4d6a4319-2883-4e62-9e31-6c501675cf0e",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%84%D8%A8%D9%86%D9%8A%20%D8%A8%D8%A7%D8%B3%D8%AA%D9%8A%D9%84%20%D9%85%D9%8A%D9%83%D8%B3%20%D8%A8%D9%8A%D9%86%D9%83%20%D8%A8%D9%86%D9%82%D8%B4%D9%87.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1962,8 +2016,10 @@ const catalog = [
    "XL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p5",
-  "photos": [],
+  "photo": "img/4405de71-1.jpg",
+  "photos": [
+   "img/4405de71-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/4405de71-b039-4197-8c50-2c7f25008bea",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%85%D9%8A%D9%83%D8%B3%20%D8%B2%D9%8A%D8%AA%D9%8A%20%D9%88%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D9%88%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%20%D8%A8%D9%86%D9%82%D9%88%D8%B4.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -1981,8 +2037,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p6",
-  "photos": [],
+  "photo": "img/998c9444-1.jpg",
+  "photos": [
+   "img/998c9444-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/998c9444-32a1-45fc-b870-1097312112fc",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%83%D9%88%D8%A7%20%D9%85%D9%8A%D9%86%D8%AA%20%D9%81%D8%A7%D8%AA%D8%AD%20%D8%AC%D8%AF%D8%A7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2000,8 +2058,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p7",
-  "photos": [],
+  "photo": "img/66816dd4-1.jpg",
+  "photos": [
+   "img/66816dd4-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/66816dd4-0295-4c86-b8fa-5d13bd0189bb",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B0%D9%87%D8%A8%D9%8A%20%D8%B4%D8%A7%D9%85%D8%A8%D9%8A%D9%86%20%D8%AF%D8%A7%D9%81%D8%A6.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2019,8 +2079,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p8",
-  "photos": [],
+  "photo": "img/663c3652-1.jpg",
+  "photos": [
+   "img/663c3652-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/663c3652-34a2-4dda-920f-30bf047cc13a",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%83%D8%AD%D9%84%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%D9%85%D9%86%D9%82%D9%88%D8%B4%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2038,8 +2100,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p9",
-  "photos": [],
+  "photo": "img/7745b572-1.jpg",
+  "photos": [
+   "img/7745b572-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/7745b572-3f44-48aa-96ba-542dd2c33f0b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2057,8 +2121,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p10",
-  "photos": [],
+  "photo": "img/91c14b78-1.jpg",
+  "photos": [
+   "img/91c14b78-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/91c14b78-9cf2-4189-9410-c6e0b2c2a301",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%B9%D8%A7%D8%AC%D9%8A%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2076,8 +2142,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p11",
-  "photos": [],
+  "photo": "img/c73d854e-1.jpg",
+  "photos": [
+   "img/c73d854e-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/c73d854e-abcc-4038-a8cb-2bae693e07f4",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%AA%D8%A7%D9%88%D8%A8%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D8%A8%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2095,8 +2163,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p12",
-  "photos": [],
+  "photo": "img/c5e92b34-1.jpg",
+  "photos": [
+   "img/c5e92b34-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/c5e92b34-8005-47ad-a753-07ac9927061b",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D8%A7%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2114,8 +2184,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p13",
-  "photos": [],
+  "photo": "img/a8e5efb1-1.jpg",
+  "photos": [
+   "img/a8e5efb1-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/a8e5efb1-6fb9-485d-aa5f-22e8f305f26c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%20%D9%85%D8%A7%D8%A6%D9%84%20%D9%84%D9%84%D9%85%D9%88%D9%81.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2133,8 +2205,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p14",
-  "photos": [],
+  "photo": "img/399b1dbc-1.jpg",
+  "photos": [
+   "img/399b1dbc-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/399b1dbc-f62d-4a99-b68b-8ec182fca813",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D9%85%D9%88%D9%81%20%D8%B1%D9%88%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2152,8 +2226,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p15",
-  "photos": [],
+  "photo": "img/4de04e9f-1.jpg",
+  "photos": [
+   "img/4de04e9f-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/4de04e9f-db73-481e-8dcb-e4c693996738",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%B2%D8%B1%D9%82%20%D8%B3%D9%85%D8%A7%D9%88%D9%89%20%D8%B1%D9%88%D8%B2%20%D8%A8%D9%86%D9%82%D8%B4%D9%87%20%D9%88%D8%B1%D8%AF%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2171,8 +2247,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p16",
-  "photos": [],
+  "photo": "img/749b62d2-1.jpg",
+  "photos": [
+   "img/749b62d2-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/749b62d2-f358-4628-9429-3d1a86b76134",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A3%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA%20%D8%B1%D9%88%D8%B2%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D9%88%D8%B1%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2190,8 +2268,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p17",
-  "photos": [],
+  "photo": "img/cea41401-1.jpg",
+  "photos": [
+   "img/cea41401-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/cea41401-4765-463a-a08a-11f5afd62427",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%B1%D9%88%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2209,8 +2289,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p18",
-  "photos": [],
+  "photo": "img/c268d05e-1.jpg",
+  "photos": [
+   "img/c268d05e-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/c268d05e-d66e-4b4b-9678-775ea5bbfe76",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2228,8 +2310,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٨٠٠ ج.م",
-  "photo": "p19",
-  "photos": [],
+  "photo": "img/aa1ad54d-1.jpg",
+  "photos": [
+   "img/aa1ad54d-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/aa1ad54d-53fb-46e5-9e16-515ce759bcaf",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2246,8 +2330,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٣٧٥ ج.م",
-  "photo": "p30",
-  "photos": [],
+  "photo": "img/7ca27dd4-1.jpg",
+  "photos": [
+   "img/7ca27dd4-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/7ca27dd4-d968-4c3c-b4ad-ed11c2f3a7f0",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2264,8 +2350,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٧٠٠ ج.م",
-  "photo": "p48",
-  "photos": [],
+  "photo": "img/afb53f4f-1.jpg",
+  "photos": [
+   "img/afb53f4f-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/afb53f4f-7b2d-4ad4-ad1d-ea93ce89e2be",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF%20%D9%85%D9%84%D9%83%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -2282,8 +2370,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٤٠٠ ج.م",
-  "photo": "p51",
-  "photos": [],
+  "photo": "img/61110aac-1.jpg",
+  "photos": [
+   "img/61110aac-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/61110aac-13bf-40ac-b44e-1e3fa8cf729c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5334,8 +5424,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٢٬٢٥٠ ج.م",
-  "photo": "p36",
-  "photos": [],
+  "photo": "img/f86dbb06-1.jpg",
+  "photos": [
+   "img/f86dbb06-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/f86dbb06-5f9e-4761-97aa-6e5e57bca773",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5352,8 +5444,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٦٥٠ ج.م",
-  "photo": "p38",
-  "photos": [],
+  "photo": "img/e3b6b655-1.jpg",
+  "photos": [
+   "img/e3b6b655-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/e3b6b655-737d-4e58-923b-95bebe504463",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%BA%D8%A7%D9%85%D9%82%20%C2%B7%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D9%A2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5370,8 +5464,10 @@ const catalog = [
    "XXL"
   ],
   "price": "٢٬٢٥٠ ج.م",
-  "photo": "p40",
-  "photos": [],
+  "photo": "img/3d53617d-1.jpg",
+  "photos": [
+   "img/3d53617d-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/3d53617d-630d-41a5-8e6d-bf40ddd46623",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%AC%D9%86%D8%B2%D8%A7%D8%B1%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5388,8 +5484,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٦٩٠ ج.م",
-  "photo": "p42",
-  "photos": [],
+  "photo": "img/167800be-1.jpg",
+  "photos": [
+   "img/167800be-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/167800be-d000-4365-82ca-d8fa8aecbfba",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A2%20%D9%82%D8%B7%D8%B9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5406,8 +5504,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٧٠٠ ج.م",
-  "photo": "p46",
-  "photos": [],
+  "photo": "img/5d04823e-1.jpg",
+  "photos": [
+   "img/5d04823e-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/5d04823e-644b-4085-95df-55b92731df96",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5424,8 +5524,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٥٠٠ ج.م",
-  "photo": "p50",
-  "photos": [],
+  "photo": "img/6da3b19f-1.jpg",
+  "photos": [
+   "img/6da3b19f-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/6da3b19f-c52f-49cb-818f-e37867df6545",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%88%D8%A8%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
@@ -5443,8 +5545,10 @@ const catalog = [
    "XXL"
   ],
   "price": "١٬٧٠٠ ج.م",
-  "photo": "p52",
-  "photos": [],
+  "photo": "img/afima-set-1.jpg",
+  "photos": [
+   "img/afima-set-1.jpg"
+  ],
   "source": "https://vatrina-style-stories.lovable.app/product/ec21ca97-6825-4526-be27-6242ae5c2277",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },

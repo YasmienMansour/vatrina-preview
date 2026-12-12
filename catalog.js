@@ -3871,6 +3871,80 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%A8%D9%88%D8%B1%D8%AF%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "prayer-kids-fuchsia-1",
+  "name": "طقم صلاة أطفال — فوشيا (مقاس ١)",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال فسكوز قطن + طرحة + سجادة مبطنة.",
+  "sizes": [
+   "مقاس ١ — ٦–٨ سنين"
+  ],
+  "price": "٧٥٥ ج.م",
+  "photo": "img/prayer-kids-fuchsia-1-1.jpg",
+  "photos": [
+   "img/prayer-kids-fuchsia-1-1.jpg",
+   "img/prayer-kids-fuchsia-1-2.jpg",
+   "img/prayer-kids-fuchsia-1-3.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25895",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%20%D9%81%D9%88%D8%B4%D9%8A%D8%A7%20%28%D9%85%D9%82%D8%A7%D8%B3%20%D9%A1%29.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-kids-fuchsia-2",
+  "name": "طقم صلاة أطفال — فوشيا (مقاس ٢)",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال فسكوز قطن + طرحة + سجادة مبطنة.",
+  "sizes": [
+   "مقاس ٢ — ٨–١٢ سنة"
+  ],
+  "price": "٨٠٠ ج.م",
+  "photo": "img/prayer-kids-fuchsia-2-1.jpg",
+  "photos": [
+   "img/prayer-kids-fuchsia-2-1.jpg",
+   "img/prayer-kids-fuchsia-2-2.jpg",
+   "img/prayer-kids-fuchsia-2-3.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25895",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%20%D9%81%D9%88%D8%B4%D9%8A%D8%A7%20%28%D9%85%D9%82%D8%A7%D8%B3%20%D9%A2%29.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-kids-rose-1",
+  "name": "طقم صلاة أطفال — وردي (مقاس ١)",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال فسكوز قطن + طرحة + سجادة مبطنة.",
+  "sizes": [
+   "مقاس ١ — ٦–٨ سنين"
+  ],
+  "price": "٧٥٥ ج.م",
+  "photo": "img/prayer-kids-rose-1-1.jpg",
+  "photos": [
+   "img/prayer-kids-rose-1-1.jpg",
+   "img/prayer-kids-rose-1-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25915",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%28%D9%85%D9%82%D8%A7%D8%B3%20%D9%A1%29.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-kids-rose-2",
+  "name": "طقم صلاة أطفال — وردي (مقاس ٢)",
+  "category": "أطقم صلاة",
+  "code": "",
+  "description": "الطقم كامل: إسدال فسكوز قطن + طرحة + سجادة مبطنة.",
+  "sizes": [
+   "مقاس ٢ — ٨–١٢ سنة"
+  ],
+  "price": "٨٠٠ ج.م",
+  "photo": "img/prayer-kids-rose-2-1.jpg",
+  "photos": [
+   "img/prayer-kids-rose-2-1.jpg",
+   "img/prayer-kids-rose-2-2.jpg"
+  ],
+  "source": "https://t.me/bymalak1/25915",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%28%D9%85%D9%82%D8%A7%D8%B3%20%D9%A2%29.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "bt-2128",
   "name": "طقم مادو هوم قطيفة — بني",
   "category": "أرواب وأطقم",
